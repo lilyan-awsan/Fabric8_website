@@ -2034,22 +2034,21 @@
     ]
   },
   {
-    "id": "F8-012",
-    "sku": "F8-012",
-    "name": "Scrubs",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "ACCESSORIES",
-    "gender": "Men / Women",
-    "sectors": "Healthcare",
-    "short": "Comfortable, easy-care scrubs for clinical teams.",
-    "long": "A two-piece top-and-pant set made from soft, breathable, easy-care fabric suited to long clinical shifts.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "Beige": "assets/products/1790636863936_Scrub_Beige_Set.webp",
+      "Black": "assets/products/Scrub Black Set.webp",
+      "Burgundy": "assets/products/Scrub Burgundy Set.webp",
+      "Charcoal": "assets/products/Scrub Charcoal Set.webp",
+      "Green": "assets/products/Scrub Green Set.webp",
+      "Light Blue": "assets/products/Scrub Light Blue Set.webp",
+      "Navy": "assets/products/Scrub Navy Set.webp",
+      "Ocean Blue": "assets/products/1789664588386_Ocean_Blue_Ocean_Blue_set.webp",
+      "Olive Green": "assets/products/Scrub Olive Green  Set.webp",
+      "White": "assets/products/Scrub White Set.webp"
+    },
     "colors": [
       "Burgundy",
       "White",
@@ -2062,68 +2061,7 @@
       "Ocean Blue",
       "Olive Green"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Burgundy": "assets/products/Scrub Burgundy Set.webp",
-      "Navy": "assets/products/Scrub Navy Set.webp",
-      "White": "assets/products/Scrub White Set.webp",
-      "Black": "assets/products/Scrub Black Set.webp",
-      "Charcoal": "assets/products/Scrub Charcoal Set.webp",
-      "Green": "assets/products/Scrub Green Set.webp",
-      "Light Blue": "assets/products/Scrub Light Blue Set.webp",
-      "Olive Green": "assets/products/Scrub Olive Green  Set.webp",
-      "Ocean Blue": "assets/products/1789664588386_Ocean_Blue_Ocean_Blue_set.webp",
-      "Beige": "assets/products/1790636863936_Scrub_Beige_Set.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "8 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1791036438947_sketch_TECHNICALS-21.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "placements": [
-      {
-        "h": 18,
-        "name": "Left Chest",
-        "r": 0,
-        "w": 18,
-        "x": 63,
-        "y": 44
-      },
-      {
-        "h": 18,
-        "name": "Right Chest",
-        "r": 0,
-        "w": 18,
-        "x": 37,
-        "y": 44
-      },
-      {
-        "h": 42,
-        "name": "Center Back",
-        "r": 0,
-        "w": 42,
-        "x": 50,
-        "y": 52
-      },
-      {
-        "h": 14,
-        "name": "Upper Sleeve",
-        "r": 8,
-        "w": 14,
-        "x": 76,
-        "y": 48
-      }
-    ],
+    "customizationCapability": "both",
     "dtfPlacements": [
       "Left Chest",
       "Right Chest",
@@ -2136,11 +2074,11 @@
       "Center Back",
       "Upper Sleeve"
     ],
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "customizationCapability": "both",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Men / Women",
+    "gsm": "180-220 GSM",
+    "id": "F8-012",
+    "image": "assets/products/Scrub Burgundy Set.webp",
     "images": [
       "assets/products/Scrub Burgundy Set.webp",
       "assets/products/Scrub Navy Set.webp",
@@ -2156,63 +2094,11 @@
       "assets/products/1790636865792_Scrub_Beige_Trousers_Back.webp",
       "assets/products/1790636867576_Scrub_Beige.webp"
     ],
-    "image": "assets/products/Scrub Burgundy Set.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "TOP WEAR",
-    "colorImageMap": {
-      "Black": "assets/products/Shirt Black.webp",
-      "Grey": "assets/products/Shirt grey.webp",
-      "Light Blue": "assets/products/Shirt Light blue.webp",
-      "Navy": "assets/products/Shirt Navy.webp",
-      "White": "assets/products/Shirt White.webp"
-    },
-    "colors": [
-      "Light Blue",
-      "White",
-      "Black",
-      "Grey",
-      "Navy"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-022",
-    "image": "assets/products/Shirt Light blue.webp",
-    "images": [
-      "assets/products/Shirt Light blue.webp",
-      "assets/products/Shirt White.webp",
-      "assets/products/Shirt Black.webp",
-      "assets/products/Shirt White Side.webp",
-      "assets/products/Shirt White Back.webp",
-      "assets/products/Shirt grey.webp",
-      "assets/products/Shirt Navy.webp"
-    ],
     "leadTime": "14-21 Business Days",
-    "long": "A clean, professional button-up shirt suited for office, retail, or client-facing roles.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Shirt Light blue.webp"
-    },
+    "long": "A two-piece top-and-pant set made from soft, breathable, easy-care fabric suited to long clinical shifts.",
     "maxQty": "",
     "moq": "8 pieces",
-    "name": "Shirts",
+    "name": "Scrubs",
     "placements": [
       {
         "h": 18,
@@ -2247,8 +2133,8 @@
         "y": 48
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Versatile button-up for a polished corporate look.",
+    "sectors": "Healthcare",
+    "short": "Comfortable, easy-care scrubs for clinical teams.",
     "sizes": [
       "XS",
       "S",
@@ -2257,9 +2143,9 @@
       "XL",
       "2XL"
     ],
-    "sketch": "assets/products/1790361913145_sketch_TECHNICALS-01.webp",
+    "sketch": "assets/products/1791036438947_sketch_TECHNICALS-21.webp",
     "sketchDescription": "",
-    "sku": "F8-022",
+    "sku": "F8-012",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
@@ -2270,6 +2156,115 @@
       "Center Back",
       "Upper Sleeve"
     ]
+  },
+  {
+    "id": "F8-022",
+    "sku": "F8-022",
+    "name": "Shirts",
+    "category": "TOP WEAR",
+    "gender": "Men",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Versatile button-up for a polished corporate look.",
+    "long": "A clean, professional button-up shirt suited for office, retail, or client-facing roles.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Light Blue",
+      "White",
+      "Black",
+      "Grey",
+      "Navy"
+    ],
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Light Blue": "assets/products/Shirt Light blue.webp",
+      "White": "assets/products/Shirt White.webp",
+      "Black": "assets/products/Shirt Black.webp",
+      "Grey": "assets/products/Shirt grey.webp",
+      "Navy": "assets/products/Shirt Navy.webp"
+    },
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
+    "moq": "8 pieces",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361913145_sketch_TECHNICALS-01.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "placements": [
+      {
+        "h": 18,
+        "name": "Left Chest",
+        "r": 0,
+        "w": 18,
+        "x": 63,
+        "y": 44
+      },
+      {
+        "h": 18,
+        "name": "Right Chest",
+        "r": 0,
+        "w": 18,
+        "x": 37,
+        "y": 44
+      },
+      {
+        "h": 42,
+        "name": "Center Back",
+        "r": 0,
+        "w": 42,
+        "x": 50,
+        "y": 52
+      },
+      {
+        "h": 14,
+        "name": "Upper Sleeve",
+        "r": 8,
+        "w": 14,
+        "x": 76,
+        "y": 48
+      }
+    ],
+    "dtfPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Shirt Light blue.webp",
+      "assets/products/Shirt White.webp",
+      "assets/products/Shirt Black.webp",
+      "assets/products/Shirt White Side.webp",
+      "assets/products/Shirt White Back.webp",
+      "assets/products/Shirt grey.webp",
+      "assets/products/Shirt Navy.webp"
+    ],
+    "image": "assets/products/Shirt Light blue.webp"
   },
   {
     "availability": "In Stock",
