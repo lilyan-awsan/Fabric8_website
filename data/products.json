@@ -276,14 +276,85 @@
     ]
   },
   {
-    "id": "F8-005",
-    "sku": "F8-005",
-    "name": "Chef Beret",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "HEAD WEAR",
+    "colorImageMap": {
+      "Black": "assets/products/Beret Hat Black.webp",
+      "Grey": "assets/products/1790358924541_Beret_Hat_Grey_1.webp",
+      "White": "assets/products/Beret Hat White Side.webp"
+    },
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "customizationCapability": "both",
+    "dtfPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
+    "embroideryPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
     "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-005",
+    "image": "assets/products/Beret Hat White Side.webp",
+    "images": [
+      "assets/products/Beret Hat White Side.webp",
+      "assets/products/Beret Hat Black.webp",
+      "assets/products/Beret Hat White 1.png",
+      "assets/products/1790358924541_Beret_Hat_Grey_1.webp",
+      "assets/products/1790358925293_Beret_Hat_Grey_Side.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A soft, flat-topped kitchen cap offering a contemporary look for culinary teams.",
+    "maxQty": "",
+    "moq": "10 pieces",
+    "name": "Chef Beret",
+    "placements": [
+      {
+        "h": 25,
+        "name": "Front Center",
+        "r": 0,
+        "w": 25,
+        "x": 50,
+        "y": 48
+      }
+    ],
     "sectors": "Food and beverage, Hospitality",
     "short": "Modern, low-profile alternative to the toque.",
-    "long": "A soft, flat-topped kitchen cap offering a contemporary look for culinary teams.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "sketch": "assets/products/1790805507199_sketch_TECHNICALS-13.webp",
+    "sketchDescription": "",
+    "sku": "F8-005",
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "supportedPlacements": [
+      "Front Center"
+    ]
+  },
+  {
+    "id": "F8-011",
+    "sku": "F8-011",
+    "name": "Chef Jackets",
+    "category": "TOP WEAR",
+    "gender": "Men",
+    "sectors": "Food and beverage, Hospitality",
+    "short": "Signature double-breasted jacket for culinary professionals.",
+    "long": "A durable, heat-resistant jacket featuring the classic double-breasted design and breathable reinforced construction.",
     "sizes": [
       "XS",
       "S",
@@ -295,106 +366,30 @@
     "colors": [
       "White",
       "Black",
-      "Grey"
+      "gray"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "White": "assets/products/Beret Hat White Side.webp",
-      "Black": "assets/products/Beret Hat Black.webp",
-      "Grey": "assets/products/1790358924541_Beret_Hat_Grey_1.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "10 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790805507199_sketch_TECHNICALS-13.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
-      "Front Center"
-    ],
-    "placements": [
-      {
-        "h": 25,
-        "name": "Front Center",
-        "r": 0,
-        "w": 25,
-        "x": 50,
-        "y": 48
-      }
-    ],
-    "dtfPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "embroideryPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Beret Hat White Side.webp",
-      "assets/products/Beret Hat Black.webp",
-      "assets/products/Beret Hat White 1.png",
-      "assets/products/1790358924541_Beret_Hat_Grey_1.webp",
-      "assets/products/1790358925293_Beret_Hat_Grey_Side.webp"
-    ],
-    "image": "assets/products/Beret Hat White Side.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "TOP WEAR",
     "colorHexMap": {
       "gray": "#3d3d3d"
     },
     "colorImageMap": {
-      "Black": "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
       "White": "assets/products/1790360611444_chef_jacket_white_1-4.webp",
+      "Black": "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
       "gray": "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
     },
-    "colors": [
-      "White",
-      "Black",
-      "gray"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
     "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
     "gsm": "180-220 GSM",
-    "id": "F8-011",
-    "image": "assets/products/1790360611444_chef_jacket_white_1-4.webp",
-    "images": [
-      "assets/products/1790360611444_chef_jacket_white_1-4.webp",
-      "assets/products/1790361492168_Chef_Jacket_White_Back_1-2.webp",
-      "assets/products/1790361493146_Chef_Jacket_White_Side_1-1.webp",
-      "assets/products/1790361494119_Chef_Jacket_White_Side_1-2.webp",
-      "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
-      "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
-    ],
     "leadTime": "14-21 Business Days",
-    "long": "A durable, heat-resistant jacket featuring the classic double-breasted design and breathable reinforced construction.",
-    "maxQty": "",
     "moq": "8 pieces",
-    "name": "Chef Jackets",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361494921_sketch_TECHNICALS-05.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Upper Left Sleeve"
+    ],
     "placements": [
       {
         "h": 18,
@@ -421,28 +416,32 @@
         "y": 48
       }
     ],
-    "sectors": "Food and beverage, Hospitality",
-    "short": "Signature double-breasted jacket for culinary professionals.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
+    "dtfPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
     ],
-    "sketch": "assets/products/1790361494921_sketch_TECHNICALS-05.webp",
-    "sketchDescription": "",
-    "sku": "F8-011",
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "supportedPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Upper Left Sleeve"
-    ]
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/1790360611444_chef_jacket_white_1-4.webp",
+      "assets/products/1790361492168_Chef_Jacket_White_Back_1-2.webp",
+      "assets/products/1790361493146_Chef_Jacket_White_Side_1-1.webp",
+      "assets/products/1790361494119_Chef_Jacket_White_Side_1-2.webp",
+      "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
+      "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
+    ],
+    "image": "assets/products/1790360611444_chef_jacket_white_1-4.webp"
   },
   {
     "availability": "In Stock",
