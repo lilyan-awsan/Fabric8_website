@@ -1,21 +1,16 @@
 [
   {
-    "availability": "Made to Order",
-    "care": "",
+    "id": "F8-010",
+    "sku": "F8-010",
+    "name": "Caps",
     "category": "HEAD WEAR",
-    "colorImageMap": {
-      "American Blue": "assets/products/Cap American Blue.webp",
-      "Black": "assets/products/Cap Black.webp",
-      "Brown": "assets/products/Cap Brown.webp",
-      "Burgundy": "assets/products/Cap Burgundy.webp",
-      "Charcoal": "assets/products/Cap Charcoal.webp",
-      "Green": "assets/products/Cap Green.webp",
-      "Kiwi": "assets/products/Cap Kiwi 2.webp",
-      "Navy": "assets/products/Cap Navy.webp",
-      "Red": "assets/products/Cap Red.webp",
-      "White": "assets/products/Cap White.webp",
-      "Yellow": "assets/products/Cap Yellow 2.webp"
-    },
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage, Automotive",
+    "short": "Adjustable branded cap for outdoor or retail teams.",
+    "long": "A structured cap that provides sun protection and a cohesive team look, easily customized with embroidery.",
+    "sizes": [
+      "one size"
+    ],
     "colors": [
       "Yellow",
       "Green",
@@ -30,41 +25,33 @@
       "Navy",
       "Red"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "embroideryPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Yellow": "assets/products/Cap Yellow 2.webp",
+      "Green": "assets/products/Cap Green.webp",
+      "Red": "assets/products/Cap Red.webp",
+      "White": "assets/products/Cap White.webp",
+      "American Blue": "assets/products/Cap American Blue.webp",
+      "Black": "assets/products/Cap Black.webp",
+      "Brown": "assets/products/Cap Brown.webp",
+      "Burgundy": "assets/products/Cap Burgundy.webp",
+      "Charcoal": "assets/products/Cap Charcoal.webp",
+      "Kiwi": "assets/products/Cap Kiwi 2.webp",
+      "Navy": "assets/products/Cap Navy.webp"
+    },
     "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Unisex",
     "gsm": "180-220 GSM",
-    "id": "F8-010",
-    "image": "assets/products/Cap Yellow 2.webp",
-    "images": [
-      "assets/products/Cap Yellow 2.webp",
-      "assets/products/Cap Green.webp",
-      "assets/products/Cap Red.webp",
-      "assets/products/Cap White.webp",
-      "assets/products/Cap American Blue.webp",
-      "assets/products/Cap White Side.webp",
-      "assets/products/Cap Black.webp",
-      "assets/products/Cap Brown.webp",
-      "assets/products/Cap Burgundy.webp",
-      "assets/products/Cap Charcoal.webp",
-      "assets/products/Cap Kiwi 2.webp",
-      "assets/products/Cap Navy.webp",
-      "assets/products/1790357941308_Cap_White_Back_1-1.webp",
-      "assets/products/1793201819604_0_Light_Grey_Light_Grey.webp"
-    ],
     "leadTime": "",
-    "long": "A structured cap that provides sun protection and a cohesive team look, easily customized with embroidery.",
-    "maxQty": "",
     "moq": "24",
-    "name": "Caps",
+    "maxQty": "",
+    "availability": "Made to Order",
+    "care": "",
+    "sketch": "assets/products/1790361638552_sketch_TECHNICALS-04.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
     "placements": [
       {
         "h": 100,
@@ -83,22 +70,36 @@
         "y": 100
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage, Automotive",
-    "short": "Adjustable branded cap for outdoor or retail teams.",
-    "sizes": [
-      "one size"
+    "dtfPlacements": [
+      "Front Center Panel",
+      "Side Panel"
     ],
-    "sketch": "assets/products/1790361638552_sketch_TECHNICALS-04.webp",
-    "sketchDescription": "",
-    "sku": "F8-010",
+    "embroideryPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "supportedPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ]
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Cap Yellow 2.webp",
+      "assets/products/Cap Green.webp",
+      "assets/products/Cap Red.webp",
+      "assets/products/Cap White.webp",
+      "assets/products/Cap American Blue.webp",
+      "assets/products/Cap White Side.webp",
+      "assets/products/Cap Black.webp",
+      "assets/products/Cap Brown.webp",
+      "assets/products/Cap Burgundy.webp",
+      "assets/products/Cap Charcoal.webp",
+      "assets/products/Cap Kiwi 2.webp",
+      "assets/products/Cap Navy.webp",
+      "assets/products/1790357941308_Cap_White_Back_1-1.webp",
+      "assets/products/1793201819604_0_Light_Grey_Light_Grey.webp"
+    ],
+    "image": "assets/products/Cap Yellow 2.webp"
   },
   {
     "availability": "In Stock",
