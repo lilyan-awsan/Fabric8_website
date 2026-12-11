@@ -1336,86 +1336,25 @@
     ]
   },
   {
-    "id": "F8-023",
-    "sku": "F8-023",
-    "name": "Hoodie",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "TOP WEAR",
-    "gender": "Men",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education",
-    "short": "Comfortable layer for casual or outdoor work settings.",
-    "long": "A soft, heavyweight hoodie offering warmth and comfort for cooler environments or casual team apparel.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorHexMap": {
+      "Black": "#111111"
+    },
+    "colorImageMap": {
+      "Black": "assets/products/Hoodie Black.webp",
+      "Grey": "assets/products/Hoodie grey.webp",
+      "Navy": "assets/products/Hoodie Navy.webp",
+      "White": "assets/products/Hoodie White Front.webp"
+    },
     "colors": [
       "Grey",
       "White",
       "Navy",
       "Black"
     ],
-    "colorHexMap": {
-      "Black": "#111111"
-    },
-    "colorImageMap": {
-      "Grey": "assets/products/Hoodie grey.webp",
-      "White": "assets/products/Hoodie White Front.webp",
-      "Black": "assets/products/Hoodie Black.webp",
-      "Navy": "assets/products/Hoodie Navy.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "12 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361960758_sketch_TECHNICALS-19.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "placements": [
-      {
-        "h": 18,
-        "name": "Left Chest",
-        "r": 0,
-        "w": 18,
-        "x": 63,
-        "y": 44
-      },
-      {
-        "h": 18,
-        "name": "Right Chest",
-        "r": 0,
-        "w": 18,
-        "x": 37,
-        "y": 44
-      },
-      {
-        "h": 42,
-        "name": "Center Back",
-        "r": 0,
-        "w": 42,
-        "x": 50,
-        "y": 52
-      },
-      {
-        "h": 14,
-        "name": "Upper Sleeve",
-        "r": 8,
-        "w": 14,
-        "x": 76,
-        "y": 48
-      }
-    ],
+    "customizationCapability": "both",
     "dtfPlacements": [
       "Left Chest",
       "Right Chest",
@@ -1428,11 +1367,11 @@
       "Center Back",
       "Upper Sleeve"
     ],
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "customizationCapability": "both",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Men",
+    "gsm": "180-220 GSM",
+    "id": "F8-023",
+    "image": "assets/products/Hoodie grey.webp",
     "images": [
       "assets/products/Hoodie grey.webp",
       "assets/products/Hoodie White Front.webp",
@@ -1442,54 +1381,11 @@
       "assets/products/Hoodie Navy.webp",
       "assets/products/Hoodie White.webp"
     ],
-    "image": "assets/products/Hoodie grey.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "OUTER WEAR",
-    "colorImageMap": {
-      "Grey": "assets/products/1790359031221_Lab_Coat_grey.webp",
-      "White": "assets/products/1790359032241_Lab_Coat_White.webp"
-    },
-    "colors": [
-      "White",
-      "Grey"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-007",
-    "image": "assets/products/1790359032241_Lab_Coat_White.webp",
-    "images": [
-      "assets/products/1790359032241_Lab_Coat_White.webp",
-      "assets/products/Lab Coat White Side.webp",
-      "assets/products/Lab Coat White Back.webp",
-      "assets/products/1790359031221_Lab_Coat_grey.webp"
-    ],
     "leadTime": "14-21 Business Days",
-    "long": "A knee-length lab coat designed for clinical and laboratory environments, with durable easy-care fabric and convenient pockets.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/1790359032241_Lab_Coat_White.webp"
-    },
+    "long": "A soft, heavyweight hoodie offering warmth and comfort for cooler environments or casual team apparel.",
     "maxQty": "",
-    "moq": "8 pieces",
-    "name": "Lab Coats",
+    "moq": "12 pieces",
+    "name": "Hoodie",
     "placements": [
       {
         "h": 18,
@@ -1524,8 +1420,8 @@
         "y": 48
       }
     ],
-    "sectors": "Healthcare",
-    "short": "Crisp, professional coats for healthcare teams.",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education",
+    "short": "Comfortable layer for casual or outdoor work settings.",
     "sizes": [
       "XS",
       "S",
@@ -1534,9 +1430,9 @@
       "XL",
       "2XL"
     ],
-    "sketch": "assets/products/1790361574944_sketch_TECHNICALS-06.webp",
+    "sketch": "assets/products/1790361960758_sketch_TECHNICALS-19.webp",
     "sketchDescription": "",
-    "sku": "F8-007",
+    "sku": "F8-023",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
@@ -1547,6 +1443,106 @@
       "Center Back",
       "Upper Sleeve"
     ]
+  },
+  {
+    "id": "F8-007",
+    "sku": "F8-007",
+    "name": "Lab Coats",
+    "category": "OUTER WEAR",
+    "gender": "Unisex",
+    "sectors": "Healthcare",
+    "short": "Crisp, professional coats for healthcare teams.",
+    "long": "A knee-length lab coat designed for clinical and laboratory environments, with durable easy-care fabric and convenient pockets.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White",
+      "Grey"
+    ],
+    "colorHexMap": {},
+    "colorImageMap": {
+      "White": "assets/products/1790359032241_Lab_Coat_White.webp",
+      "Grey": "assets/products/1790359031221_Lab_Coat_grey.webp"
+    },
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
+    "moq": "8 pieces",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361574944_sketch_TECHNICALS-06.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "placements": [
+      {
+        "h": 18,
+        "name": "Left Chest",
+        "r": 0,
+        "w": 18,
+        "x": 63,
+        "y": 44
+      },
+      {
+        "h": 18,
+        "name": "Right Chest",
+        "r": 0,
+        "w": 18,
+        "x": 37,
+        "y": 44
+      },
+      {
+        "h": 42,
+        "name": "Center Back",
+        "r": 0,
+        "w": 42,
+        "x": 50,
+        "y": 52
+      },
+      {
+        "h": 14,
+        "name": "Upper Sleeve",
+        "r": 8,
+        "w": 14,
+        "x": 76,
+        "y": 48
+      }
+    ],
+    "dtfPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/1790359032241_Lab_Coat_White.webp",
+      "assets/products/Lab Coat White Side.webp",
+      "assets/products/Lab Coat White Back.webp",
+      "assets/products/1790359031221_Lab_Coat_grey.webp"
+    ],
+    "image": "assets/products/1790359032241_Lab_Coat_White.webp"
   },
   {
     "availability": "Made to Order",
