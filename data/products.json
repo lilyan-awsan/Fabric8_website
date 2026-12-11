@@ -206,14 +206,84 @@
     ]
   },
   {
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "category": "HEAD WEAR",
+    "colorImageMap": {
+      "Black": "assets/products/Chef Bandana Black.webp",
+      "Grey": "assets/products/Chef Bandana Grey.webp",
+      "White": "assets/products/Chef Bandana White.webp"
+    },
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "customizationCapability": "both",
+    "dtfPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
+    "embroideryPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
     "id": "F8-006",
-    "sku": "F8-006",
+    "image": "assets/products/Chef Bandana White.webp",
+    "images": [
+      "assets/products/Chef Bandana White.webp",
+      "assets/products/Chef Bandana White Front.webp",
+      "assets/products/Chef Bandana Black.webp",
+      "assets/products/Chef Bandana Grey.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A tie-back bandana that keeps hair contained and sweat away from the face during high-heat kitchen work.",
+    "maxQty": "",
+    "moq": "50 pieces",
     "name": "Chef Bandana",
+    "placements": [
+      {
+        "h": 25,
+        "name": "Front Center",
+        "r": 0,
+        "w": 25,
+        "x": 50,
+        "y": 48
+      }
+    ],
+    "sectors": "Food and beverage, Hospitality",
+    "short": "Practical head covering for active kitchen staff.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "sketch": "assets/products/1790361561131_sketch_TECHNICALS-10.webp",
+    "sketchDescription": "",
+    "sku": "F8-006",
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "supportedPlacements": [
+      "Front Center"
+    ]
+  },
+  {
+    "id": "F8-005",
+    "sku": "F8-005",
+    "name": "Chef Beret",
     "category": "HEAD WEAR",
     "gender": "Unisex",
     "sectors": "Food and beverage, Hospitality",
-    "short": "Practical head covering for active kitchen staff.",
-    "long": "A tie-back bandana that keeps hair contained and sweat away from the face during high-heat kitchen work.",
+    "short": "Modern, low-profile alternative to the toque.",
+    "long": "A soft, flat-topped kitchen cap offering a contemporary look for culinary teams.",
     "sizes": [
       "XS",
       "S",
@@ -229,18 +299,18 @@
     ],
     "colorHexMap": {},
     "colorImageMap": {
-      "White": "assets/products/Chef Bandana White.webp",
-      "Black": "assets/products/Chef Bandana Black.webp",
-      "Grey": "assets/products/Chef Bandana Grey.webp"
+      "White": "assets/products/Beret Hat White Side.webp",
+      "Black": "assets/products/Beret Hat Black.webp",
+      "Grey": "assets/products/1790358924541_Beret_Hat_Grey_1.webp"
     },
     "fabric": "Premium Poly-Cotton Blend",
     "gsm": "180-220 GSM",
     "leadTime": "14-21 Business Days",
-    "moq": "50 pieces",
+    "moq": "10 pieces",
     "maxQty": "",
     "availability": "In Stock",
     "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361561131_sketch_TECHNICALS-10.webp",
+    "sketch": "assets/products/1790805507199_sketch_TECHNICALS-13.webp",
     "sketchDescription": "",
     "supportedPlacements": [
       "Front Center"
@@ -268,42 +338,6 @@
       "Direct To Fabric (DTF) Printing"
     ],
     "customizationCapability": "both",
-    "images": [
-      "assets/products/Chef Bandana White.webp",
-      "assets/products/Chef Bandana White Front.webp",
-      "assets/products/Chef Bandana Black.webp",
-      "assets/products/Chef Bandana Grey.webp"
-    ],
-    "image": "assets/products/Chef Bandana White.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "HEAD WEAR",
-    "colorImageMap": {
-      "Black": "assets/products/Beret Hat Black.webp",
-      "Grey": "assets/products/1790358924541_Beret_Hat_Grey_1.webp",
-      "White": "assets/products/Beret Hat White Side.webp"
-    },
-    "colors": [
-      "White",
-      "Black",
-      "Grey"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "embroideryPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-005",
-    "image": "assets/products/Beret Hat White Side.webp",
     "images": [
       "assets/products/Beret Hat White Side.webp",
       "assets/products/Beret Hat Black.webp",
@@ -311,46 +345,7 @@
       "assets/products/1790358924541_Beret_Hat_Grey_1.webp",
       "assets/products/1790358925293_Beret_Hat_Grey_Side.webp"
     ],
-    "leadTime": "14-21 Business Days",
-    "long": "A soft, flat-topped kitchen cap offering a contemporary look for culinary teams.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Beret Hat White Side.webp"
-    },
-    "maxQty": "",
-    "moq": "10 pieces",
-    "name": "Chef Beret",
-    "placements": [
-      {
-        "h": 25,
-        "name": "Front Center",
-        "r": 0,
-        "w": 25,
-        "x": 50,
-        "y": 48
-      }
-    ],
-    "sectors": "Food and beverage, Hospitality",
-    "short": "Modern, low-profile alternative to the toque.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1790805507199_sketch_TECHNICALS-13.webp",
-    "sketchDescription": "",
-    "sku": "F8-005",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
-      "Front Center"
-    ]
+    "image": "assets/products/Beret Hat White Side.webp"
   },
   {
     "availability": "In Stock",
