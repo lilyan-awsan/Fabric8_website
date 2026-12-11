@@ -2158,14 +2158,122 @@
     ]
   },
   {
-    "id": "F8-022",
-    "sku": "F8-022",
-    "name": "Shirts",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "TOP WEAR",
+    "colorImageMap": {
+      "Black": "assets/products/Shirt Black.webp",
+      "Grey": "assets/products/Shirt grey.webp",
+      "Light Blue": "assets/products/Shirt Light blue.webp",
+      "Navy": "assets/products/Shirt Navy.webp",
+      "White": "assets/products/Shirt White.webp"
+    },
+    "colors": [
+      "Light Blue",
+      "White",
+      "Black",
+      "Grey",
+      "Navy"
+    ],
+    "customizationCapability": "both",
+    "dtfPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
     "gender": "Men",
+    "gsm": "180-220 GSM",
+    "id": "F8-022",
+    "image": "assets/products/Shirt Light blue.webp",
+    "images": [
+      "assets/products/Shirt Light blue.webp",
+      "assets/products/Shirt White.webp",
+      "assets/products/Shirt Black.webp",
+      "assets/products/Shirt White Side.webp",
+      "assets/products/Shirt White Back.webp",
+      "assets/products/Shirt grey.webp",
+      "assets/products/Shirt Navy.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A clean, professional button-up shirt suited for office, retail, or client-facing roles.",
+    "maxQty": "",
+    "moq": "8 pieces",
+    "name": "Shirts",
+    "placements": [
+      {
+        "h": 18,
+        "name": "Left Chest",
+        "r": 0,
+        "w": 18,
+        "x": 63,
+        "y": 44
+      },
+      {
+        "h": 18,
+        "name": "Right Chest",
+        "r": 0,
+        "w": 18,
+        "x": 37,
+        "y": 44
+      },
+      {
+        "h": 42,
+        "name": "Center Back",
+        "r": 0,
+        "w": 42,
+        "x": 50,
+        "y": 52
+      },
+      {
+        "h": 14,
+        "name": "Upper Sleeve",
+        "r": 8,
+        "w": 14,
+        "x": 76,
+        "y": 48
+      }
+    ],
     "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
     "short": "Versatile button-up for a polished corporate look.",
-    "long": "A clean, professional button-up shirt suited for office, retail, or client-facing roles.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "sketch": "assets/products/1790361913145_sketch_TECHNICALS-01.webp",
+    "sketchDescription": "",
+    "sku": "F8-022",
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ]
+  },
+  {
+    "id": "F8-018",
+    "sku": "F8-018",
+    "name": "T-shirt",
+    "category": "TOP WEAR",
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Everyday essential for casual team uniforms.",
+    "long": "A soft, breathable cotton tee ideal for casual work environments, events, or team apparel programs.",
     "sizes": [
       "XS",
       "S",
@@ -2175,28 +2283,34 @@
       "2XL"
     ],
     "colors": [
-      "Light Blue",
+      "Navy",
       "White",
+      "American Blue",
+      "Army Green",
       "Black",
-      "Grey",
-      "Navy"
+      "Burgundy",
+      "Charcoal",
+      "Light Blue"
     ],
     "colorHexMap": {},
     "colorImageMap": {
-      "Light Blue": "assets/products/Shirt Light blue.webp",
-      "White": "assets/products/Shirt White.webp",
-      "Black": "assets/products/Shirt Black.webp",
-      "Grey": "assets/products/Shirt grey.webp",
-      "Navy": "assets/products/Shirt Navy.webp"
+      "Navy": "assets/products/T-shirt Navy.webp",
+      "Burgundy": "assets/products/T-shirt Burgundy.webp",
+      "White": "assets/products/T-shirt White.webp",
+      "American Blue": "assets/products/T-shirt American Blue.webp",
+      "Army Green": "assets/products/T-shirt Army Green.webp",
+      "Black": "assets/products/T-shirt Black.webp",
+      "Charcoal": "assets/products/T-shirt Charcoal.webp",
+      "Light Blue": "assets/products/T-shirt Light Blue.webp"
     },
     "fabric": "Premium Poly-Cotton Blend",
     "gsm": "180-220 GSM",
     "leadTime": "14-21 Business Days",
-    "moq": "8 pieces",
+    "moq": "24 pieces",
     "maxQty": "",
     "availability": "In Stock",
     "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361913145_sketch_TECHNICALS-01.webp",
+    "sketch": "assets/products/1790361790301_sketch_TECHNICALS-03.webp",
     "sketchDescription": "",
     "supportedPlacements": [
       "Left Chest",
@@ -2255,59 +2369,6 @@
       "Direct To Fabric (DTF) Printing"
     ],
     "customizationCapability": "both",
-    "images": [
-      "assets/products/Shirt Light blue.webp",
-      "assets/products/Shirt White.webp",
-      "assets/products/Shirt Black.webp",
-      "assets/products/Shirt White Side.webp",
-      "assets/products/Shirt White Back.webp",
-      "assets/products/Shirt grey.webp",
-      "assets/products/Shirt Navy.webp"
-    ],
-    "image": "assets/products/Shirt Light blue.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "TOP WEAR",
-    "colorImageMap": {
-      "American Blue": "assets/products/T-shirt American Blue.webp",
-      "Army Green": "assets/products/T-shirt Army Green.webp",
-      "Black": "assets/products/T-shirt Black.webp",
-      "Burgundy": "assets/products/T-shirt Burgundy.webp",
-      "Charcoal": "assets/products/T-shirt Charcoal.webp",
-      "Light Blue": "assets/products/T-shirt Light Blue.webp",
-      "Navy": "assets/products/T-shirt Navy.webp",
-      "White": "assets/products/T-shirt White.webp"
-    },
-    "colors": [
-      "Navy",
-      "White",
-      "American Blue",
-      "Army Green",
-      "Black",
-      "Burgundy",
-      "Charcoal",
-      "Light Blue"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-018",
-    "image": "assets/products/T-shirt Navy.webp",
     "images": [
       "assets/products/T-shirt Navy.webp",
       "assets/products/T-shirt Burgundy.webp",
@@ -2320,73 +2381,7 @@
       "assets/products/T-shirt Charcoal.webp",
       "assets/products/T-shirt Light Blue.webp"
     ],
-    "leadTime": "14-21 Business Days",
-    "long": "A soft, breathable cotton tee ideal for casual work environments, events, or team apparel programs.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/T-shirt Navy.webp"
-    },
-    "maxQty": "",
-    "moq": "24 pieces",
-    "name": "T-shirt",
-    "placements": [
-      {
-        "h": 18,
-        "name": "Left Chest",
-        "r": 0,
-        "w": 18,
-        "x": 63,
-        "y": 44
-      },
-      {
-        "h": 18,
-        "name": "Right Chest",
-        "r": 0,
-        "w": 18,
-        "x": 37,
-        "y": 44
-      },
-      {
-        "h": 42,
-        "name": "Center Back",
-        "r": 0,
-        "w": 42,
-        "x": 50,
-        "y": 52
-      },
-      {
-        "h": 14,
-        "name": "Upper Sleeve",
-        "r": 8,
-        "w": 14,
-        "x": 76,
-        "y": 48
-      }
-    ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Everyday essential for casual team uniforms.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1790361790301_sketch_TECHNICALS-03.webp",
-    "sketchDescription": "",
-    "sku": "F8-018",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ]
+    "image": "assets/products/T-shirt Navy.webp"
   },
   {
     "availability": "In Stock",
