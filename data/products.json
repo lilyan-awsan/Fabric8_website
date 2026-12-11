@@ -2383,50 +2383,51 @@
     ]
   },
   {
-    "id": "F8-009",
-    "sku": "F8-009",
-    "name": "Workwear / Waiter Pants",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "BOTTOM WEAR",
-    "gender": "Men",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Polished, comfortable pants for service staff.",
-    "long": "A versatile pant designed for all-day wear in hospitality and service settings, with wrinkle-resistant fabric and comfortable movement.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "Beige": "assets/products/Trousers Beige.webp",
+      "Black": "assets/products/Trousers Black.webp",
+      "Charcoal": "assets/products/Trousers Charcoal.webp",
+      "Navy": "assets/products/Trousers Navy Front.webp"
+    },
     "colors": [
       "Black",
       "Beige",
       "Navy",
       "Charcoal"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Black": "assets/products/Trousers Black.webp",
-      "Beige": "assets/products/Trousers Beige.webp",
-      "Navy": "assets/products/Trousers Navy Front.webp",
-      "Charcoal": "assets/products/Trousers Charcoal.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "8 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361623238_sketch_TECHNICALS-08.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Left Hip Pocket",
       "Right Hip Pocket",
       "Left Cargo Pocket / Leg",
       "Right Cargo Pocket / Leg"
     ],
+    "embroideryPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Men",
+    "gsm": "180-220 GSM",
+    "id": "F8-009",
+    "image": "assets/products/Trousers Black.webp",
+    "images": [
+      "assets/products/Trousers Black.webp",
+      "assets/products/Trousers Beige.webp",
+      "assets/products/Trousers Navy Front.webp",
+      "assets/products/Trousers Black back.webp",
+      "assets/products/Trousers Charcoal.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A versatile pant designed for all-day wear in hospitality and service settings, with wrinkle-resistant fabric and comfortable movement.",
+    "maxQty": "",
+    "moq": "8 pieces",
+    "name": "Workwear / Waiter Pants",
     "placements": [
       {
         "h": 15,
@@ -2461,43 +2462,47 @@
         "y": 55
       }
     ],
-    "dtfPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Polished, comfortable pants for service staff.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
-    "embroideryPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
+    "sketch": "assets/products/1790361623238_sketch_TECHNICALS-08.webp",
+    "sketchDescription": "",
+    "sku": "F8-009",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Trousers Black.webp",
-      "assets/products/Trousers Beige.webp",
-      "assets/products/Trousers Navy Front.webp",
-      "assets/products/Trousers Black back.webp",
-      "assets/products/Trousers Charcoal.webp"
-    ],
-    "image": "assets/products/Trousers Black.webp"
+    "supportedPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ]
   },
   {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
+    "id": "F8-024",
+    "sku": "F8-024",
+    "name": "Zip-up Hoodie",
     "category": "OUTER WEAR",
-    "colorImageMap": {
-      "Black": "assets/products/Zip up Black -.webp",
-      "Charcoal": "assets/products/Zip Up Charcoal.webp",
-      "Light Grey": "assets/products/Zip up Light Grey-.webp",
-      "Navy": "assets/products/Zip up Navy-.webp",
-      "White": "assets/products/Zip up white-.webp"
-    },
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Food & beverage, Aviation",
+    "short": "Easy-layer hoodie for year-round versatility.",
+    "long": "A full-zip hoodie with easy on/off wear over uniforms, durable fabric, and a relaxed fit.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "colors": [
       "Navy",
       "White",
@@ -2505,43 +2510,29 @@
       "Charcoal",
       "Light Grey"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-024",
-    "image": "assets/products/Zip up Navy-.webp",
-    "images": [
-      "assets/products/Zip up Navy-.webp",
-      "assets/products/Zip up white-.webp",
-      "assets/products/Zip up Black -.webp",
-      "assets/products/Zip Up Charcoal.webp",
-      "assets/products/Zip up Light Grey-.webp",
-      "assets/products/1789768845404_Zip_up_white_Back.webp",
-      "assets/products/1789768846520_Zip_up_white_Side.webp"
-    ],
-    "leadTime": "14-21 Business Days",
-    "long": "A full-zip hoodie with easy on/off wear over uniforms, durable fabric, and a relaxed fit.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Zip up Navy-.webp"
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Navy": "assets/products/Zip up Navy-.webp",
+      "White": "assets/products/Zip up white-.webp",
+      "Black": "assets/products/Zip up Black -.webp",
+      "Charcoal": "assets/products/Zip Up Charcoal.webp",
+      "Light Grey": "assets/products/Zip up Light Grey-.webp"
     },
-    "maxQty": "",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
     "moq": "12 pieces",
-    "name": "Zip-up Hoodie",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361972833_sketch_TECHNICALS-18.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
     "placements": [
       {
         "h": 18,
@@ -2576,28 +2567,32 @@
         "y": 48
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Food & beverage, Aviation",
-    "short": "Easy-layer hoodie for year-round versatility.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1790361972833_sketch_TECHNICALS-18.webp",
-    "sketchDescription": "",
-    "sku": "F8-024",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
       "Center Back",
       "Upper Sleeve"
-    ]
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Zip up Navy-.webp",
+      "assets/products/Zip up white-.webp",
+      "assets/products/Zip up Black -.webp",
+      "assets/products/Zip Up Charcoal.webp",
+      "assets/products/Zip up Light Grey-.webp",
+      "assets/products/1789768845404_Zip_up_white_Back.webp",
+      "assets/products/1789768846520_Zip_up_white_Side.webp"
+    ],
+    "image": "assets/products/Zip up Navy-.webp"
   }
 ]
