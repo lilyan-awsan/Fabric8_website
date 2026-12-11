@@ -1,16 +1,21 @@
 [
   {
-    "id": "F8-010",
-    "sku": "F8-010",
-    "name": "Caps",
+    "availability": "Made to Order",
+    "care": "",
     "category": "HEAD WEAR",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage, Automotive",
-    "short": "Adjustable branded cap for outdoor or retail teams.",
-    "long": "A structured cap that provides sun protection and a cohesive team look, easily customized with embroidery.",
-    "sizes": [
-      "one size"
-    ],
+    "colorImageMap": {
+      "American Blue": "assets/products/Cap American Blue.webp",
+      "Black": "assets/products/Cap Black.webp",
+      "Brown": "assets/products/Cap Brown.webp",
+      "Burgundy": "assets/products/Cap Burgundy.webp",
+      "Charcoal": "assets/products/Cap Charcoal.webp",
+      "Green": "assets/products/Cap Green.webp",
+      "Kiwi": "assets/products/Cap Kiwi 2.webp",
+      "Navy": "assets/products/Cap Navy.webp",
+      "Red": "assets/products/Cap Red.webp",
+      "White": "assets/products/Cap White.webp",
+      "Yellow": "assets/products/Cap Yellow 2.webp"
+    },
     "colors": [
       "Yellow",
       "Green",
@@ -25,33 +30,41 @@
       "Navy",
       "Red"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Yellow": "assets/products/Cap Yellow 2.webp",
-      "Green": "assets/products/Cap Green.webp",
-      "Red": "assets/products/Cap Red.webp",
-      "White": "assets/products/Cap White.webp",
-      "American Blue": "assets/products/Cap American Blue.webp",
-      "Black": "assets/products/Cap Black.webp",
-      "Brown": "assets/products/Cap Brown.webp",
-      "Burgundy": "assets/products/Cap Burgundy.webp",
-      "Charcoal": "assets/products/Cap Charcoal.webp",
-      "Kiwi": "assets/products/Cap Kiwi 2.webp",
-      "Navy": "assets/products/Cap Navy.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "",
-    "moq": "24",
-    "maxQty": "",
-    "availability": "Made to Order",
-    "care": "",
-    "sketch": "assets/products/1790361638552_sketch_TECHNICALS-04.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Front Center Panel",
       "Side Panel"
     ],
+    "embroideryPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-010",
+    "image": "assets/products/Cap Yellow 2.webp",
+    "images": [
+      "assets/products/Cap Yellow 2.webp",
+      "assets/products/Cap Green.webp",
+      "assets/products/Cap Red.webp",
+      "assets/products/Cap White.webp",
+      "assets/products/Cap American Blue.webp",
+      "assets/products/Cap White Side.webp",
+      "assets/products/Cap Black.webp",
+      "assets/products/Cap Brown.webp",
+      "assets/products/Cap Burgundy.webp",
+      "assets/products/Cap Charcoal.webp",
+      "assets/products/Cap Kiwi 2.webp",
+      "assets/products/Cap Navy.webp",
+      "assets/products/1790357941308_Cap_White_Back_1-1.webp",
+      "assets/products/1793201819604_0_Light_Grey_Light_Grey.webp"
+    ],
+    "leadTime": "",
+    "long": "A structured cap that provides sun protection and a cohesive team look, easily customized with embroidery.",
+    "maxQty": "",
+    "moq": "24",
+    "name": "Caps",
     "placements": [
       {
         "h": 100,
@@ -70,150 +83,21 @@
         "y": 100
       }
     ],
-    "dtfPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "embroideryPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Cap Yellow 2.webp",
-      "assets/products/Cap Green.webp",
-      "assets/products/Cap Red.webp",
-      "assets/products/Cap White.webp",
-      "assets/products/Cap American Blue.webp",
-      "assets/products/Cap White Side.webp",
-      "assets/products/Cap Black.webp",
-      "assets/products/Cap Brown.webp",
-      "assets/products/Cap Burgundy.webp",
-      "assets/products/Cap Charcoal.webp",
-      "assets/products/Cap Kiwi 2.webp",
-      "assets/products/Cap Navy.webp",
-      "assets/products/1790357941308_Cap_White_Back_1-1.webp",
-      "assets/products/1793201819604_0_Light_Grey_Light_Grey.webp"
-    ],
-    "image": "assets/products/Cap Yellow 2.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "BOTTOM WEAR",
-    "colorImageMap": {
-      "Beige": "assets/products/1790360460895_Cargo_Beige_trousers.webp",
-      "Black": "assets/products/1790360461773_Cargo_Black_trousers_with_black.webp",
-      "Charcoal": "assets/products/1790360462764_Cargo_Charcoal_trousers_with_grey_in_the_back.webp",
-      "Navy": "assets/products/1790360463571_Cargo_Navy_trousers_with_navy_back.webp"
-    },
-    "colors": [
-      "Beige",
-      "Black",
-      "Charcoal",
-      "Navy"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg",
-      "left"
-    ],
-    "embroideryPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-008",
-    "image": "assets/products/1790360460895_Cargo_Beige_trousers.webp",
-    "images": [
-      "assets/products/1790360460895_Cargo_Beige_trousers.webp",
-      "assets/products/1790360458649_Cargo_Beige_trousers_Back_1-1.webp",
-      "assets/products/1790360459985_Cargo_Beige_trousers_Side_1-2.webp",
-      "assets/products/1790360461773_Cargo_Black_trousers_with_black.webp",
-      "assets/products/1790360462764_Cargo_Charcoal_trousers_with_grey_in_the_back.webp",
-      "assets/products/1790360463571_Cargo_Navy_trousers_with_navy_back.webp"
-    ],
-    "leadTime": "14-21 Business Days",
-    "long": "Rugged pants with utility pockets and reinforced stitching for facilities, warehouse, or maintenance staff.",
-    "maxQty": "",
-    "moq": "8 pieces",
-    "name": "Cargo Pants",
-    "placements": [
-      {
-        "h": 15,
-        "name": "Left Hip Pocket",
-        "r": 0,
-        "w": 15,
-        "x": 63.5,
-        "y": 45
-      },
-      {
-        "h": 15,
-        "name": "Right Hip Pocket",
-        "r": 0,
-        "w": 15,
-        "x": 38,
-        "y": 35
-      },
-      {
-        "h": 16,
-        "name": "Left Cargo Pocket / Leg",
-        "r": 0,
-        "w": 16,
-        "x": 65,
-        "y": 55
-      },
-      {
-        "h": 16,
-        "name": "Right Cargo Pocket / Leg",
-        "r": 0,
-        "w": 16,
-        "x": 35,
-        "y": 55
-      },
-      {
-        "h": 9.4,
-        "name": "left",
-        "r": 0,
-        "w": 10.6,
-        "x": 60.3,
-        "y": 80.8
-      }
-    ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Durable, functional pants for on-the-go teams.",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage, Automotive",
+    "short": "Adjustable branded cap for outdoor or retail teams.",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
+      "one size"
     ],
-    "sketch": "assets/products/1790361604454_sketch_TECHNICALS-07.webp",
+    "sketch": "assets/products/1790361638552_sketch_TECHNICALS-04.webp",
     "sketchDescription": "",
-    "sku": "F8-008",
+    "sku": "F8-010",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
     "supportedPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg",
-      "left"
+      "Front Center Panel",
+      "Side Panel"
     ]
   },
   {
