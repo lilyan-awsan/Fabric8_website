@@ -444,48 +444,47 @@
     ]
   },
   {
-    "id": "F8-013",
-    "sku": "F8-013",
-    "name": "Chef Pants",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "BOTTOM WEAR",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Food & beverage",
-    "short": "Comfortable, durable pants built for the kitchen.",
-    "long": "Loose-fit pants designed for comfort and safety in hot kitchen environments with durable stain-resistant fabric.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "Black": "assets/products/Chef Trousers black.webp",
+      "Black Striped": "assets/products/Chef Trousers Striped Black.webp",
+      "Grey": "assets/products/Chef Trousers Grey.webp"
+    },
     "colors": [
       "Black Striped",
       "Black",
       "Grey"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Black Striped": "assets/products/Chef Trousers Striped Black.webp",
-      "Black": "assets/products/Chef Trousers black.webp",
-      "Grey": "assets/products/Chef Trousers Grey.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "18 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1791134573923_sketch_Chef_Pants.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Left Hip Pocket",
       "Right Hip Pocket",
       "Left Cargo Pocket / Leg",
       "Right Cargo Pocket / Leg"
     ],
+    "embroideryPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-013",
+    "image": "assets/products/Chef Trousers Striped Black.webp",
+    "images": [
+      "assets/products/Chef Trousers Striped Black.webp",
+      "assets/products/Chef Trousers black.webp",
+      "assets/products/Chef Trousers Grey.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "Loose-fit pants designed for comfort and safety in hot kitchen environments with durable stain-resistant fabric.",
+    "maxQty": "",
+    "moq": "18 pieces",
+    "name": "Chef Pants",
     "placements": [
       {
         "h": 15,
@@ -520,34 +519,52 @@
         "y": 55
       }
     ],
-    "dtfPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
+    "sectors": "Food and beverage, Hospitality, Food & beverage",
+    "short": "Comfortable, durable pants built for the kitchen.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
-    "embroideryPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
+    "sketch": "assets/products/1791134573923_sketch_Chef_Pants.webp",
+    "sketchDescription": "",
+    "sku": "F8-013",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Chef Trousers Striped Black.webp",
-      "assets/products/Chef Trousers black.webp",
-      "assets/products/Chef Trousers Grey.webp"
-    ],
-    "image": "assets/products/Chef Trousers Striped Black.webp"
+    "supportedPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ]
   },
   {
-    "availability": "Made to Order",
-    "care": "Machine wash cold, No Tumble Dry",
+    "id": "F8-026",
+    "sku": "F8-026",
+    "name": "Crewneck Pullover",
     "category": "TOP WEAR",
+    "gender": "Unisex",
+    "sectors": "Corporate, Hospitality, Food & beverage, Healthcare, Industrial",
+    "short": "Clean. Comfortable. Effortlessly cool, made for easy everyday wear.",
+    "long": "Effortless comfort, timeless style. Our Crewneck Pullovers are designed with a clean, versatile silhouette that makes everyday dressing easy. Perfect for layering or wearing solo. A workplace essential in cold weather, keeps your look polished, relaxed, and effortlessly on point.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy",
+      "Grey"
+    ],
     "colorHexMap": {
       "Grey": "#7f8c8d"
     },
@@ -557,48 +574,21 @@
       "Navy": "assets/products/1790805167214_Crewneck_pullover_long-sleeve_Navy_Front.webp",
       "White": "assets/products/1790805168084_Crewneck_pullover_long-White_Back.webp"
     },
-    "colors": [
-      "Black",
-      "White",
-      "Navy",
-      "Grey"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
     "fabric": "Premium 80% ring spun combed cotton and 20% recycled polyester",
-    "gender": "Men / Women / Unisex",
     "gsm": "280 GSM",
-    "id": "F8-026",
-    "image": "assets/products/1790805165163_Crewneck_pullover_long-sleeve_Black_Front.webp",
-    "images": [
-      "assets/products/1790805165163_Crewneck_pullover_long-sleeve_Black_Front.webp",
-      "assets/products/1790805166252_Crewneck_pullover_long-sleeve_Light_Grey_Front.webp",
-      "assets/products/1790805167214_Crewneck_pullover_long-sleeve_Navy_Front.webp",
-      "assets/products/1790805168084_Crewneck_pullover_long-White_Back.webp",
-      "assets/products/1790805168885_Crewneck_pullover_long-White_Front.webp",
-      "assets/products/1791036305320_Crewneck_pullover_long-White_Side.webp"
-    ],
     "leadTime": "14-21 Business Days",
-    "long": "Effortless comfort, timeless style. Our Crewneck Pullovers are designed with a clean, versatile silhouette that makes everyday dressing easy. Perfect for layering or wearing solo. A workplace essential in cold weather, keeps your look polished, relaxed, and effortlessly on point.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/1790805165163_Crewneck_pullover_long-sleeve_Black_Front.webp"
-    },
-    "maxQty": "",
     "moq": "16",
-    "name": "Crewneck Pullover",
+    "maxQty": "",
+    "availability": "Made to Order",
+    "care": "Machine wash cold, No Tumble Dry",
+    "sketch": "assets/products/1791036331768_sketch_TECHNICALS-25.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Full Back",
+      "Upper Sleeve"
+    ],
     "placements": [
       {
         "h": 18,
@@ -633,28 +623,32 @@
         "y": 34
       }
     ],
-    "sectors": "Corporate, Hospitality, Food & beverage, Healthcare, Industrial",
-    "short": "Clean. Comfortable. Effortlessly cool, made for easy everyday wear.",
-    "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
+    "dtfPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
     ],
-    "sketch": "assets/products/1791036331768_sketch_TECHNICALS-25.webp",
-    "sketchDescription": "",
-    "sku": "F8-026",
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "supportedPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Full Back",
-      "Upper Sleeve"
-    ]
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/1790805165163_Crewneck_pullover_long-sleeve_Black_Front.webp",
+      "assets/products/1790805166252_Crewneck_pullover_long-sleeve_Light_Grey_Front.webp",
+      "assets/products/1790805167214_Crewneck_pullover_long-sleeve_Navy_Front.webp",
+      "assets/products/1790805168084_Crewneck_pullover_long-White_Back.webp",
+      "assets/products/1790805168885_Crewneck_pullover_long-White_Front.webp",
+      "assets/products/1791036305320_Crewneck_pullover_long-White_Side.webp"
+    ],
+    "image": "assets/products/1790805165163_Crewneck_pullover_long-sleeve_Black_Front.webp"
   },
   {
     "availability": "In Stock",
