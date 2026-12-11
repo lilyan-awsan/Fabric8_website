@@ -1,16 +1,21 @@
 [
   {
-    "id": "F8-010",
-    "sku": "F8-010",
-    "name": "Caps",
+    "availability": "Made to Order",
+    "care": "",
     "category": "HEAD WEAR",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage, Automotive",
-    "short": "Adjustable branded cap for outdoor or retail teams.",
-    "long": "A structured cap that provides sun protection and a cohesive team look, easily customized with embroidery.",
-    "sizes": [
-      "one size"
-    ],
+    "colorImageMap": {
+      "American Blue": "assets/products/Cap American Blue.webp",
+      "Black": "assets/products/Cap Black.webp",
+      "Brown": "assets/products/Cap Brown.webp",
+      "Burgundy": "assets/products/Cap Burgundy.webp",
+      "Charcoal": "assets/products/Cap Charcoal.webp",
+      "Green": "assets/products/Cap Green.webp",
+      "Kiwi": "assets/products/Cap Kiwi 2.webp",
+      "Navy": "assets/products/Cap Navy.webp",
+      "Red": "assets/products/Cap Red.webp",
+      "White": "assets/products/Cap White.webp",
+      "Yellow": "assets/products/Cap Yellow 2.webp"
+    },
     "colors": [
       "Yellow",
       "Green",
@@ -25,33 +30,41 @@
       "Navy",
       "Red"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Yellow": "assets/products/Cap Yellow 2.webp",
-      "Green": "assets/products/Cap Green.webp",
-      "Red": "assets/products/Cap Red.webp",
-      "White": "assets/products/Cap White.webp",
-      "American Blue": "assets/products/Cap American Blue.webp",
-      "Black": "assets/products/Cap Black.webp",
-      "Brown": "assets/products/Cap Brown.webp",
-      "Burgundy": "assets/products/Cap Burgundy.webp",
-      "Charcoal": "assets/products/Cap Charcoal.webp",
-      "Kiwi": "assets/products/Cap Kiwi 2.webp",
-      "Navy": "assets/products/Cap Navy.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "",
-    "moq": "24",
-    "maxQty": "",
-    "availability": "Made to Order",
-    "care": "",
-    "sketch": "assets/products/1790361638552_sketch_TECHNICALS-04.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Front Center Panel",
       "Side Panel"
     ],
+    "embroideryPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-010",
+    "image": "assets/products/Cap Yellow 2.webp",
+    "images": [
+      "assets/products/Cap Yellow 2.webp",
+      "assets/products/Cap Green.webp",
+      "assets/products/Cap Red.webp",
+      "assets/products/Cap White.webp",
+      "assets/products/Cap American Blue.webp",
+      "assets/products/Cap White Side.webp",
+      "assets/products/Cap Black.webp",
+      "assets/products/Cap Brown.webp",
+      "assets/products/Cap Burgundy.webp",
+      "assets/products/Cap Charcoal.webp",
+      "assets/products/Cap Kiwi 2.webp",
+      "assets/products/Cap Navy.webp",
+      "assets/products/1790357941308_Cap_White_Back_1-1.webp",
+      "assets/products/1793201819604_0_Light_Grey_Light_Grey.webp"
+    ],
+    "leadTime": "",
+    "long": "A structured cap that provides sun protection and a cohesive team look, easily customized with embroidery.",
+    "maxQty": "",
+    "moq": "24",
+    "name": "Caps",
     "placements": [
       {
         "h": 100,
@@ -70,89 +83,68 @@
         "y": 100
       }
     ],
-    "dtfPlacements": [
-      "Front Center Panel",
-      "Side Panel"
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage, Automotive",
+    "short": "Adjustable branded cap for outdoor or retail teams.",
+    "sizes": [
+      "one size"
     ],
-    "embroideryPlacements": [
-      "Front Center Panel",
-      "Side Panel"
-    ],
+    "sketch": "assets/products/1790361638552_sketch_TECHNICALS-04.webp",
+    "sketchDescription": "",
+    "sku": "F8-010",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Cap Yellow 2.webp",
-      "assets/products/Cap Green.webp",
-      "assets/products/Cap Red.webp",
-      "assets/products/Cap White.webp",
-      "assets/products/Cap American Blue.webp",
-      "assets/products/Cap White Side.webp",
-      "assets/products/Cap Black.webp",
-      "assets/products/Cap Brown.webp",
-      "assets/products/Cap Burgundy.webp",
-      "assets/products/Cap Charcoal.webp",
-      "assets/products/Cap Kiwi 2.webp",
-      "assets/products/Cap Navy.webp",
-      "assets/products/1790357941308_Cap_White_Back_1-1.webp",
-      "assets/products/1793201819604_0_Light_Grey_Light_Grey.webp"
-    ],
-    "image": "assets/products/Cap Yellow 2.webp"
+    "supportedPlacements": [
+      "Front Center Panel",
+      "Side Panel"
+    ]
   },
   {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
+    "id": "F8-003",
+    "sku": "F8-003",
+    "name": "Cargo Vest",
     "category": "TOP WEAR",
-    "colorImageMap": {
-      "Army Green": "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp",
-      "Beige": "assets/products/1790358818658_Cargo_Vest_Beige_1-1.webp",
-      "Black": "assets/products/1790358821426_Cargo_Vest_Black_1-1.webp",
-      "Navy": "assets/products/1790358822316_Cargo_Vest_Navy_1-1.webp"
-    },
+    "gender": "Men",
+    "sectors": "Hospitality, Corporate, Healthcare, Industrial, Aviation",
+    "short": "Rugged utility vest with functional storage.",
+    "long": "Built for staff who need hands-free storage on the job, with secure pockets for tools, phones, and equipment.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "colors": [
       "Army Green",
       "Beige",
       "Black",
       "Navy"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-003",
-    "image": "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp",
-    "images": [
-      "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp",
-      "assets/products/1790358818658_Cargo_Vest_Beige_1-1.webp",
-      "assets/products/1790358819502_Cargo_Vest_Beige_Back_1.webp",
-      "assets/products/1790358820347_Cargo_Vest_Beige_Side.webp",
-      "assets/products/1790358821426_Cargo_Vest_Black_1-1.webp",
-      "assets/products/1790358822316_Cargo_Vest_Navy_1-1.webp"
-    ],
-    "leadTime": "14-21 Business Days",
-    "long": "Built for staff who need hands-free storage on the job, with secure pockets for tools, phones, and equipment.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp"
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Army Green": "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp",
+      "Beige": "assets/products/1790358818658_Cargo_Vest_Beige_1-1.webp",
+      "Black": "assets/products/1790358821426_Cargo_Vest_Black_1-1.webp",
+      "Navy": "assets/products/1790358822316_Cargo_Vest_Navy_1-1.webp"
     },
-    "maxQty": "",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
     "moq": "12",
-    "name": "Cargo Vest",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790556550433_sketch_TECHNICALS-20.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
     "placements": [
       {
         "h": 18,
@@ -187,29 +179,32 @@
         "y": 48
       }
     ],
-    "sectors": "Hospitality, Corporate, Healthcare, Industrial, Aviation",
-    "short": "Rugged utility vest with functional storage.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1790556550433_sketch_TECHNICALS-20.webp",
-    "sketchDescription": "",
-    "sku": "F8-003",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
       "Center Back",
       "Upper Sleeve"
-    ]
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp",
+      "assets/products/1790358818658_Cargo_Vest_Beige_1-1.webp",
+      "assets/products/1790358819502_Cargo_Vest_Beige_Back_1.webp",
+      "assets/products/1790358820347_Cargo_Vest_Beige_Side.webp",
+      "assets/products/1790358821426_Cargo_Vest_Black_1-1.webp",
+      "assets/products/1790358822316_Cargo_Vest_Navy_1-1.webp"
+    ],
+    "image": "assets/products/1790358817639_Cargo_Vest_Army_Green_1-1.webp"
   },
   {
     "availability": "In Stock",
