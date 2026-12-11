@@ -1669,48 +1669,49 @@
     ]
   },
   {
-    "id": "F8-019",
-    "sku": "F8-019",
-    "name": "Oversized T-shirt",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "TOP WEAR",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Relaxed, modern fit for a trend-forward team look.",
-    "long": "A loose, oversized tee that offers a contemporary silhouette for casual or streetwear-inspired uniform programs.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "Black": "assets/products/Oversize Tshirt Black 1.webp",
+      "Grey": "assets/products/Oversize Tshirt Grey 1.webp",
+      "White": "assets/products/Oversize Tshirt White 1.webp"
+    },
     "colors": [
       "Grey",
       "White",
       "Black"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Grey": "assets/products/Oversize Tshirt Grey 1.webp",
-      "Black": "assets/products/Oversize Tshirt Black 1.webp",
-      "White": "assets/products/Oversize Tshirt White 1.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "12 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361816579_sketch_TECHNICALS-14.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
       "Center Back",
       "Upper Sleeve"
     ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-019",
+    "image": "assets/products/Oversize Tshirt Grey 1.webp",
+    "images": [
+      "assets/products/Oversize Tshirt Grey 1.webp",
+      "assets/products/Oversize Tshirt Black 1.webp",
+      "assets/products/Oversize Tshirt White 1.webp",
+      "assets/products/Oversize Tshirt White Side.webp",
+      "assets/products/Oversize Tshirt White Back.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A loose, oversized tee that offers a contemporary silhouette for casual or streetwear-inspired uniform programs.",
+    "maxQty": "",
+    "moq": "12 pieces",
+    "name": "Oversized T-shirt",
     "placements": [
       {
         "h": 18,
@@ -1745,61 +1746,47 @@
         "y": 48
       }
     ],
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Relaxed, modern fit for a trend-forward team look.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
+    "sketch": "assets/products/1790361816579_sketch_TECHNICALS-14.webp",
+    "sketchDescription": "",
+    "sku": "F8-019",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Oversize Tshirt Grey 1.webp",
-      "assets/products/Oversize Tshirt Black 1.webp",
-      "assets/products/Oversize Tshirt White 1.webp",
-      "assets/products/Oversize Tshirt White Side.webp",
-      "assets/products/Oversize Tshirt White Back.webp"
-    ],
-    "image": "assets/products/Oversize Tshirt Grey 1.webp"
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ]
   },
   {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
+    "id": "F8-001",
+    "sku": "F8-001",
+    "name": "Premium Polo Shirt",
     "category": "TOP WEAR",
-    "colorImageMap": {
-      "American Blue": "assets/products/1790358678682_American_Blue_American_Blue.webp",
-      "Army Green": "assets/products/1790358671142_Army_Green_Olive_Green.webp",
-      "Beige": "assets/products/1790358659699_Polo_Beige.webp",
-      "Black": "assets/products/1790358660717_Polo_Black.webp",
-      "Blue": "assets/products/1790606198521_1790358661712_Polo_blue.webp",
-      "Brown": "assets/products/1790358662661_Polo_Brown.webp",
-      "Burgundy": "assets/products/1790358663502_Polo_Burgundy.webp",
-      "Charcoal": "assets/products/1790358664388_Polo_Charcoal.webp",
-      "Dark Green": "assets/products/1790358665371_Dark_Green_Dark_Green.webp",
-      "Deep Turquoise": "assets/products/1790358676616_Turquoise_Blue_Turquoise_blue_2-2.webp",
-      "Green": "assets/products/1790358666198_Polo_Green.webp",
-      "Kiwi": "assets/products/1790358666999_Polo_Kiwi.webp",
-      "Light Blue": "assets/products/1790358668107_Light_Blue_Light_Blue.webp",
-      "Light Grey": "assets/products/1790358669131_Light_Grey_Light_grey.webp",
-      "Navy": "assets/products/1790358670220_Polo_Navy.webp",
-      "Olive Green": "assets/products/1790358658500_Olive_Green_Army_Green.webp",
-      "Orange": "assets/products/1790358672817_Polo_Orange.webp",
-      "Pink": "assets/products/1790358673674_Polo_Pink.webp",
-      "Purple Blue": "assets/products/1790358674566_Purple_Blue_Puple_Blue.webp",
-      "Red": "assets/products/1790358675503_Polo_Red.webp",
-      "Turquoise Blue": "assets/products/1790606590752_Turquoise_Blue_Turquoise_blue_1-2.webp",
-      "White": "assets/products/Polo White Front.webp",
-      "Yellow": "assets/products/1790358677712_Polo_Yellow.webp"
-    },
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage",
+    "short": "Premium corporate polo, clean and professional.",
+    "long": "A tailored, comfortable polo shirt made from durable cotton or cotton-blend fabric. Reinforced collar and cuffs hold their shape through repeated washing, making it ideal for daily corporate wear.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "colors": [
       "Blue",
       "Purple Blue",
@@ -1826,57 +1813,47 @@
       "Deep Turquoise",
       "Yellow"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Blue": "assets/products/1790606198521_1790358661712_Polo_blue.webp",
+      "Purple Blue": "assets/products/1790358674566_Purple_Blue_Puple_Blue.webp",
+      "Pink": "assets/products/1790358673674_Polo_Pink.webp",
+      "Beige": "assets/products/1790358659699_Polo_Beige.webp",
+      "Burgundy": "assets/products/1790358663502_Polo_Burgundy.webp",
+      "Dark Green": "assets/products/1790358665371_Dark_Green_Dark_Green.webp",
+      "White": "assets/products/Polo White Front.webp",
+      "Olive Green": "assets/products/1790358658500_Olive_Green_Army_Green.webp",
+      "Black": "assets/products/1790358660717_Polo_Black.webp",
+      "Brown": "assets/products/1790358662661_Polo_Brown.webp",
+      "Charcoal": "assets/products/1790358664388_Polo_Charcoal.webp",
+      "Green": "assets/products/1790358666198_Polo_Green.webp",
+      "Kiwi": "assets/products/1790358666999_Polo_Kiwi.webp",
+      "Light Blue": "assets/products/1790358668107_Light_Blue_Light_Blue.webp",
+      "Light Grey": "assets/products/1790358669131_Light_Grey_Light_grey.webp",
+      "Navy": "assets/products/1790358670220_Polo_Navy.webp",
+      "Army Green": "assets/products/1790358671142_Army_Green_Olive_Green.webp",
+      "Orange": "assets/products/1790358672817_Polo_Orange.webp",
+      "Red": "assets/products/1790358675503_Polo_Red.webp",
+      "Deep Turquoise": "assets/products/1790358676616_Turquoise_Blue_Turquoise_blue_2-2.webp",
+      "Yellow": "assets/products/1790358677712_Polo_Yellow.webp",
+      "American Blue": "assets/products/1790358678682_American_Blue_American_Blue.webp",
+      "Turquoise Blue": "assets/products/1790606590752_Turquoise_Blue_Turquoise_blue_1-2.webp"
+    },
     "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
     "gsm": "180-220 GSM",
-    "id": "F8-001",
-    "image": "assets/products/1790606198521_1790358661712_Polo_blue.webp",
-    "images": [
-      "assets/products/1790606198521_1790358661712_Polo_blue.webp",
-      "assets/products/1790358674566_Purple_Blue_Puple_Blue.webp",
-      "assets/products/1790358673674_Polo_Pink.webp",
-      "assets/products/1790358659699_Polo_Beige.webp",
-      "assets/products/1790358663502_Polo_Burgundy.webp",
-      "assets/products/1790358665371_Dark_Green_Dark_Green.webp",
-      "assets/products/Polo White Front.webp",
-      "assets/products/Polo White Side.webp",
-      "assets/products/Polo White Back.webp",
-      "assets/products/1790358658500_Olive_Green_Army_Green.webp",
-      "assets/products/1790358660717_Polo_Black.webp",
-      "assets/products/1790358662661_Polo_Brown.webp",
-      "assets/products/1790358664388_Polo_Charcoal.webp",
-      "assets/products/1790358666198_Polo_Green.webp",
-      "assets/products/1790358666999_Polo_Kiwi.webp",
-      "assets/products/1790358668107_Light_Blue_Light_Blue.webp",
-      "assets/products/1790358669131_Light_Grey_Light_grey.webp",
-      "assets/products/1790358670220_Polo_Navy.webp",
-      "assets/products/1790358671142_Army_Green_Olive_Green.webp",
-      "assets/products/1790358672817_Polo_Orange.webp",
-      "assets/products/1790358675503_Polo_Red.webp",
-      "assets/products/1790358676616_Turquoise_Blue_Turquoise_blue_2-2.webp",
-      "assets/products/1790358677712_Polo_Yellow.webp",
-      "assets/products/1790358678682_American_Blue_American_Blue.webp",
-      "assets/products/1790606590752_Turquoise_Blue_Turquoise_blue_1-2.webp",
-      "assets/products/1793201674853_0_Light_Yellow_Light_Yellow.webp"
-    ],
     "leadTime": "14-21 Business Days",
-    "long": "A tailored, comfortable polo shirt made from durable cotton or cotton-blend fabric. Reinforced collar and cuffs hold their shape through repeated washing, making it ideal for daily corporate wear.",
-    "maxQty": "",
     "moq": "8 pieces",
-    "name": "Premium Polo Shirt",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361535692_sketch_TECHNICALS-02.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
     "placements": [
       {
         "h": 5,
@@ -1911,29 +1888,52 @@
         "y": 48
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation, Food & beverage",
-    "short": "Premium corporate polo, clean and professional.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1790361535692_sketch_TECHNICALS-02.webp",
-    "sketchDescription": "",
-    "sku": "F8-001",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
       "Center Back",
       "Upper Sleeve"
-    ]
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/1790606198521_1790358661712_Polo_blue.webp",
+      "assets/products/1790358674566_Purple_Blue_Puple_Blue.webp",
+      "assets/products/1790358673674_Polo_Pink.webp",
+      "assets/products/1790358659699_Polo_Beige.webp",
+      "assets/products/1790358663502_Polo_Burgundy.webp",
+      "assets/products/1790358665371_Dark_Green_Dark_Green.webp",
+      "assets/products/Polo White Front.webp",
+      "assets/products/Polo White Side.webp",
+      "assets/products/Polo White Back.webp",
+      "assets/products/1790358658500_Olive_Green_Army_Green.webp",
+      "assets/products/1790358660717_Polo_Black.webp",
+      "assets/products/1790358662661_Polo_Brown.webp",
+      "assets/products/1790358664388_Polo_Charcoal.webp",
+      "assets/products/1790358666198_Polo_Green.webp",
+      "assets/products/1790358666999_Polo_Kiwi.webp",
+      "assets/products/1790358668107_Light_Blue_Light_Blue.webp",
+      "assets/products/1790358669131_Light_Grey_Light_grey.webp",
+      "assets/products/1790358670220_Polo_Navy.webp",
+      "assets/products/1790358671142_Army_Green_Olive_Green.webp",
+      "assets/products/1790358672817_Polo_Orange.webp",
+      "assets/products/1790358675503_Polo_Red.webp",
+      "assets/products/1790358676616_Turquoise_Blue_Turquoise_blue_2-2.webp",
+      "assets/products/1790358677712_Polo_Yellow.webp",
+      "assets/products/1790358678682_American_Blue_American_Blue.webp",
+      "assets/products/1790606590752_Turquoise_Blue_Turquoise_blue_1-2.webp",
+      "assets/products/1793201674853_0_Light_Yellow_Light_Yellow.webp"
+    ],
+    "image": "assets/products/1790606198521_1790358661712_Polo_blue.webp"
   },
   {
     "availability": "In Stock",
