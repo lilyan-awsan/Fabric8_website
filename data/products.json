@@ -990,75 +990,22 @@
     ]
   },
   {
-    "id": "F8-014",
-    "sku": "F8-014",
-    "name": "Full Apron",
+    "availability": "",
+    "care": "",
     "category": "ACCESSORIES",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Corporate, Industrial",
-    "short": "Classic full-coverage apron for kitchen and service staff.",
-    "long": "A durable apron covering chest to knees, secured with adjustable neck and waist ties for a comfortable fit.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "Black": "assets/products/Full Apron Black.webp",
+      "Black Striped": "assets/products/Full Apron Striped Black.webp",
+      "Grey": "assets/products/Full Apron Grey.webp",
+      "White": "assets/products/Full Apron White.webp"
+    },
     "colors": [
       "Black Striped",
       "Grey",
       "White",
       "Black"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Black Striped": "assets/products/Full Apron Striped Black.webp",
-      "Grey": "assets/products/Full Apron Grey.webp",
-      "White": "assets/products/Full Apron White.webp",
-      "Black": "assets/products/Full Apron Black.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "24",
-    "maxQty": "",
-    "availability": "",
-    "care": "",
-    "sketch": "assets/products/1791036418301_sketch_TECHNICALS-26.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
-      "Center Chest (Bib)",
-      "Bottom Left Corner",
-      "Bottom Right Corner"
-    ],
-    "placements": [
-      {
-        "h": 15,
-        "name": "Center Chest (Bib)",
-        "r": 0,
-        "w": 15,
-        "x": 50,
-        "y": 35.5
-      },
-      {
-        "h": 12,
-        "name": "Bottom Left Corner",
-        "r": 0,
-        "w": 12,
-        "x": 43.5,
-        "y": 73.5
-      },
-      {
-        "h": 12,
-        "name": "Bottom Right Corner",
-        "r": 0,
-        "w": 12,
-        "x": 56.5,
-        "y": 73.5
-      }
-    ],
+    "customizationCapability": "both",
     "dtfPlacements": [
       "Center Chest (Bib)",
       "Bottom Left Corner",
@@ -1069,11 +1016,11 @@
       "Bottom Left Corner",
       "Bottom Right Corner"
     ],
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "customizationCapability": "both",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-014",
+    "image": "assets/products/Full Apron Striped Black.webp",
     "images": [
       "assets/products/Full Apron Striped Black.webp",
       "assets/products/Full Apron Grey.webp",
@@ -1082,56 +1029,11 @@
       "assets/products/Full Apron White Side.webp",
       "assets/products/Full Apron White Back.webp"
     ],
-    "image": "assets/products/Full Apron Striped Black.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "ACCESSORIES",
-    "colorImageMap": {
-      "Black": "assets/products/Full W pocket Apron Black.webp",
-      "Black Striped": "assets/products/Full W pocket Striped Black.webp",
-      "Grey": "assets/products/Full Apron W pocket Grey.webp",
-      "White": "assets/products/Full Apron W pocket White.webp"
-    },
-    "colors": [
-      "Grey",
-      "Black Striped",
-      "White",
-      "Black"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Center Chest (Bib)",
-      "Bottom Left Corner",
-      "Bottom Right Corner"
-    ],
-    "embroideryPlacements": [
-      "Center Chest (Bib)",
-      "Bottom Left Corner",
-      "Bottom Right Corner"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-015",
-    "image": "assets/products/Full Apron W pocket Grey.webp",
-    "images": [
-      "assets/products/Full Apron W pocket Grey.webp",
-      "assets/products/Full W pocket Striped Black.webp",
-      "assets/products/Full Apron W pocket White.webp",
-      "assets/products/Full W pocket Apron Black.webp"
-    ],
     "leadTime": "14-21 Business Days",
-    "long": "A full protective apron with a front pocket for order pads, tools, or a phone.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Full Apron W pocket Grey.webp"
-    },
+    "long": "A durable apron covering chest to knees, secured with adjustable neck and waist ties for a comfortable fit.",
     "maxQty": "",
-    "moq": "24 pieces",
-    "name": "Full Apron With Pocket",
+    "moq": "24",
+    "name": "Full Apron",
     "placements": [
       {
         "h": 15,
@@ -1159,7 +1061,7 @@
       }
     ],
     "sectors": "Food and beverage, Hospitality, Corporate, Industrial",
-    "short": "Full-coverage apron with added on-the-job storage.",
+    "short": "Classic full-coverage apron for kitchen and service staff.",
     "sizes": [
       "XS",
       "S",
@@ -1168,9 +1070,9 @@
       "XL",
       "2XL"
     ],
-    "sketch": "assets/products/1790361751141_sketch_TECHNICALS-15.webp",
+    "sketch": "assets/products/1791036418301_sketch_TECHNICALS-26.webp",
     "sketchDescription": "",
-    "sku": "F8-015",
+    "sku": "F8-014",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
@@ -1180,6 +1082,99 @@
       "Bottom Left Corner",
       "Bottom Right Corner"
     ]
+  },
+  {
+    "id": "F8-015",
+    "sku": "F8-015",
+    "name": "Full Apron With Pocket",
+    "category": "ACCESSORIES",
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Corporate, Industrial",
+    "short": "Full-coverage apron with added on-the-job storage.",
+    "long": "A full protective apron with a front pocket for order pads, tools, or a phone.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Grey",
+      "Black Striped",
+      "White",
+      "Black"
+    ],
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Grey": "assets/products/Full Apron W pocket Grey.webp",
+      "Black Striped": "assets/products/Full W pocket Striped Black.webp",
+      "White": "assets/products/Full Apron W pocket White.webp",
+      "Black": "assets/products/Full W pocket Apron Black.webp"
+    },
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
+    "moq": "24 pieces",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361751141_sketch_TECHNICALS-15.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Center Chest (Bib)",
+      "Bottom Left Corner",
+      "Bottom Right Corner"
+    ],
+    "placements": [
+      {
+        "h": 15,
+        "name": "Center Chest (Bib)",
+        "r": 0,
+        "w": 15,
+        "x": 50,
+        "y": 35.5
+      },
+      {
+        "h": 12,
+        "name": "Bottom Left Corner",
+        "r": 0,
+        "w": 12,
+        "x": 43.5,
+        "y": 73.5
+      },
+      {
+        "h": 12,
+        "name": "Bottom Right Corner",
+        "r": 0,
+        "w": 12,
+        "x": 56.5,
+        "y": 73.5
+      }
+    ],
+    "dtfPlacements": [
+      "Center Chest (Bib)",
+      "Bottom Left Corner",
+      "Bottom Right Corner"
+    ],
+    "embroideryPlacements": [
+      "Center Chest (Bib)",
+      "Bottom Left Corner",
+      "Bottom Right Corner"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Full Apron W pocket Grey.webp",
+      "assets/products/Full W pocket Striped Black.webp",
+      "assets/products/Full Apron W pocket White.webp",
+      "assets/products/Full W pocket Apron Black.webp"
+    ],
+    "image": "assets/products/Full Apron W pocket Grey.webp"
   },
   {
     "availability": "In Stock",
