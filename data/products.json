@@ -1935,14 +1935,113 @@
     ]
   },
   {
-    "id": "F8-025",
-    "sku": "F8-025",
-    "name": "Puffer Jacket",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "OUTER WEAR",
+    "colorImageMap": {
+      "Black": "assets/products/Puff Jacket Black.webp",
+      "Navy": "assets/products/Puff Jacket Navy.webp"
+    },
+    "colors": [
+      "Black",
+      "Navy"
+    ],
+    "customizationCapability": "both",
+    "dtfPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
     "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-025",
+    "image": "assets/products/Puff Jacket Black.webp",
+    "images": [
+      "assets/products/Puff Jacket Black.webp",
+      "assets/products/Puff Jacket Black Side.webp",
+      "assets/products/Puff Jacket Black Back.webp",
+      "assets/products/Puff Jacket Navy.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A lightweight quilted jacket with water-resistant fabric and insulated construction for outdoor or cold conditions.",
+    "maxQty": "",
+    "moq": "8 pieces",
+    "name": "Puffer Jacket",
+    "placements": [
+      {
+        "h": 18,
+        "name": "Left Chest",
+        "r": 0,
+        "w": 18,
+        "x": 63,
+        "y": 44
+      },
+      {
+        "h": 18,
+        "name": "Right Chest",
+        "r": 0,
+        "w": 18,
+        "x": 37,
+        "y": 44
+      },
+      {
+        "h": 42,
+        "name": "Center Back",
+        "r": 0,
+        "w": 42,
+        "x": 50,
+        "y": 52
+      },
+      {
+        "h": 14,
+        "name": "Upper Sleeve",
+        "r": 8,
+        "w": 14,
+        "x": 76,
+        "y": 48
+      }
+    ],
     "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
     "short": "Insulated outerwear for cold-weather work environments.",
-    "long": "A lightweight quilted jacket with water-resistant fabric and insulated construction for outdoor or cold conditions.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "sketch": "assets/products/1791036388098_sketch_TECHNICALS-28.webp",
+    "sketchDescription": "",
+    "sku": "F8-025",
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ]
+  },
+  {
+    "id": "F8-012",
+    "sku": "F8-012",
+    "name": "Scrubs",
+    "category": "ACCESSORIES",
+    "gender": "Men / Women",
+    "sectors": "Healthcare",
+    "short": "Comfortable, easy-care scrubs for clinical teams.",
+    "long": "A two-piece top-and-pant set made from soft, breathable, easy-care fabric suited to long clinical shifts.",
     "sizes": [
       "XS",
       "S",
@@ -1952,13 +2051,29 @@
       "2XL"
     ],
     "colors": [
+      "Burgundy",
+      "White",
+      "Beige",
       "Black",
-      "Navy"
+      "Charcoal",
+      "Green",
+      "Light Blue",
+      "Navy",
+      "Ocean Blue",
+      "Olive Green"
     ],
     "colorHexMap": {},
     "colorImageMap": {
-      "Black": "assets/products/Puff Jacket Black.webp",
-      "Navy": "assets/products/Puff Jacket Navy.webp"
+      "Burgundy": "assets/products/Scrub Burgundy Set.webp",
+      "Navy": "assets/products/Scrub Navy Set.webp",
+      "White": "assets/products/Scrub White Set.webp",
+      "Black": "assets/products/Scrub Black Set.webp",
+      "Charcoal": "assets/products/Scrub Charcoal Set.webp",
+      "Green": "assets/products/Scrub Green Set.webp",
+      "Light Blue": "assets/products/Scrub Light Blue Set.webp",
+      "Olive Green": "assets/products/Scrub Olive Green  Set.webp",
+      "Ocean Blue": "assets/products/1789664588386_Ocean_Blue_Ocean_Blue_set.webp",
+      "Beige": "assets/products/1790636863936_Scrub_Beige_Set.webp"
     },
     "fabric": "Premium Poly-Cotton Blend",
     "gsm": "180-220 GSM",
@@ -1967,7 +2082,7 @@
     "maxQty": "",
     "availability": "In Stock",
     "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1791036388098_sketch_TECHNICALS-28.webp",
+    "sketch": "assets/products/1791036438947_sketch_TECHNICALS-21.webp",
     "sketchDescription": "",
     "supportedPlacements": [
       "Left Chest",
@@ -2026,60 +2141,6 @@
       "Direct To Fabric (DTF) Printing"
     ],
     "customizationCapability": "both",
-    "images": [
-      "assets/products/Puff Jacket Black.webp",
-      "assets/products/Puff Jacket Black Side.webp",
-      "assets/products/Puff Jacket Black Back.webp",
-      "assets/products/Puff Jacket Navy.webp"
-    ],
-    "image": "assets/products/Puff Jacket Black.webp"
-  },
-  {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "category": "ACCESSORIES",
-    "colorImageMap": {
-      "Beige": "assets/products/1790636863936_Scrub_Beige_Set.webp",
-      "Black": "assets/products/Scrub Black Set.webp",
-      "Burgundy": "assets/products/Scrub Burgundy Set.webp",
-      "Charcoal": "assets/products/Scrub Charcoal Set.webp",
-      "Green": "assets/products/Scrub Green Set.webp",
-      "Light Blue": "assets/products/Scrub Light Blue Set.webp",
-      "Navy": "assets/products/Scrub Navy Set.webp",
-      "Ocean Blue": "assets/products/1789664588386_Ocean_Blue_Ocean_Blue_set.webp",
-      "Olive Green": "assets/products/Scrub Olive Green  Set.webp",
-      "White": "assets/products/Scrub White Set.webp"
-    },
-    "colors": [
-      "Burgundy",
-      "White",
-      "Beige",
-      "Black",
-      "Charcoal",
-      "Green",
-      "Light Blue",
-      "Navy",
-      "Ocean Blue",
-      "Olive Green"
-    ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-012",
-    "image": "assets/products/Scrub Burgundy Set.webp",
     "images": [
       "assets/products/Scrub Burgundy Set.webp",
       "assets/products/Scrub Navy Set.webp",
@@ -2095,73 +2156,7 @@
       "assets/products/1790636865792_Scrub_Beige_Trousers_Back.webp",
       "assets/products/1790636867576_Scrub_Beige.webp"
     ],
-    "leadTime": "14-21 Business Days",
-    "long": "A two-piece top-and-pant set made from soft, breathable, easy-care fabric suited to long clinical shifts.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Scrub Burgundy Set.webp"
-    },
-    "maxQty": "",
-    "moq": "8 pieces",
-    "name": "Scrubs",
-    "placements": [
-      {
-        "h": 18,
-        "name": "Left Chest",
-        "r": 0,
-        "w": 18,
-        "x": 63,
-        "y": 44
-      },
-      {
-        "h": 18,
-        "name": "Right Chest",
-        "r": 0,
-        "w": 18,
-        "x": 37,
-        "y": 44
-      },
-      {
-        "h": 42,
-        "name": "Center Back",
-        "r": 0,
-        "w": 42,
-        "x": 50,
-        "y": 52
-      },
-      {
-        "h": 14,
-        "name": "Upper Sleeve",
-        "r": 8,
-        "w": 14,
-        "x": 76,
-        "y": 48
-      }
-    ],
-    "sectors": "Healthcare",
-    "short": "Comfortable, easy-care scrubs for clinical teams.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1791036438947_sketch_TECHNICALS-21.webp",
-    "sketchDescription": "",
-    "sku": "F8-012",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ]
+    "image": "assets/products/Scrub Burgundy Set.webp"
   },
   {
     "availability": "In Stock",
