@@ -651,22 +651,19 @@
     ]
   },
   {
-    "id": "F8-021",
-    "sku": "F8-021",
-    "name": "Dri-Fit Polo",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "TOP WEAR",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Performance polo for active, client-facing teams.",
-    "long": "A professional polo silhouette with moisture-wicking performance fabric for active or outdoor staff.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "Black": "assets/products/Dri Fit Black Polo.webp",
+      "Blue": "assets/products/Dri Fit Blue Polo 2.webp",
+      "Green": "assets/products/Dri Fit Green Polo.webp",
+      "Grey": "assets/products/Dri Fit Grey Polo.webp",
+      "Light Blue": "assets/products/Dri Fit Light Blue Polo 1.webp",
+      "Red": "assets/products/Dri Fit polo Red 3.webp",
+      "White": "assets/products/Dri Fit Polo White.webp",
+      "Yellow": "assets/products/Dri Fit Polo Yellow 3.webp"
+    },
     "colors": [
       "Black",
       "White",
@@ -677,32 +674,41 @@
       "Red",
       "Yellow"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Black": "assets/products/Dri Fit Black Polo.webp",
-      "White": "assets/products/Dri Fit Polo White.webp",
-      "Blue": "assets/products/Dri Fit Blue Polo 2.webp",
-      "Grey": "assets/products/Dri Fit Grey Polo.webp",
-      "Green": "assets/products/Dri Fit Green Polo.webp",
-      "Light Blue": "assets/products/Dri Fit Light Blue Polo 1.webp",
-      "Red": "assets/products/Dri Fit polo Red 3.webp",
-      "Yellow": "assets/products/Dri Fit Polo Yellow 3.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "24 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361888329_sketch_TECHNICALS-02.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
       "Center Back",
       "Upper Sleeve"
     ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-021",
+    "image": "assets/products/Dri Fit Black Polo.webp",
+    "images": [
+      "assets/products/Dri Fit Black Polo.webp",
+      "assets/products/Dri Fit Polo White.webp",
+      "assets/products/Dri Fit Polo White Side.webp",
+      "assets/products/Dri Fit Polo White Back.webp",
+      "assets/products/Dri Fit Blue Polo 2.webp",
+      "assets/products/Dri Fit Grey Polo.webp",
+      "assets/products/Dri Fit Green Polo.webp",
+      "assets/products/Dri Fit Light Blue Polo 1.webp",
+      "assets/products/Dri Fit polo Red 3.webp",
+      "assets/products/Dri Fit Polo Yellow 3.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A professional polo silhouette with moisture-wicking performance fabric for active or outdoor staff.",
+    "maxQty": "",
+    "moq": "24 pieces",
+    "name": "Dri-Fit Polo",
     "placements": [
       {
         "h": 18,
@@ -737,36 +743,29 @@
         "y": 48
       }
     ],
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Performance polo for active, client-facing teams.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
+    "sketch": "assets/products/1790361888329_sketch_TECHNICALS-02.webp",
+    "sketchDescription": "",
+    "sku": "F8-021",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/Dri Fit Black Polo.webp",
-      "assets/products/Dri Fit Polo White.webp",
-      "assets/products/Dri Fit Polo White Side.webp",
-      "assets/products/Dri Fit Polo White Back.webp",
-      "assets/products/Dri Fit Blue Polo 2.webp",
-      "assets/products/Dri Fit Grey Polo.webp",
-      "assets/products/Dri Fit Green Polo.webp",
-      "assets/products/Dri Fit Light Blue Polo 1.webp",
-      "assets/products/Dri Fit polo Red 3.webp",
-      "assets/products/Dri Fit Polo Yellow 3.webp"
-    ],
-    "image": "assets/products/Dri Fit Black Polo.webp"
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ]
   },
   {
     "availability": "In Stock",
@@ -991,55 +990,49 @@
     ]
   },
   {
-    "availability": "",
-    "care": "",
+    "id": "F8-014",
+    "sku": "F8-014",
+    "name": "Full Apron",
     "category": "ACCESSORIES",
-    "colorImageMap": {
-      "Black": "assets/products/Full Apron Black.webp",
-      "Black Striped": "assets/products/Full Apron Striped Black.webp",
-      "Grey": "assets/products/Full Apron Grey.webp",
-      "White": "assets/products/Full Apron White.webp"
-    },
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Corporate, Industrial",
+    "short": "Classic full-coverage apron for kitchen and service staff.",
+    "long": "A durable apron covering chest to knees, secured with adjustable neck and waist ties for a comfortable fit.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "colors": [
       "Black Striped",
       "Grey",
       "White",
       "Black"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Center Chest (Bib)",
-      "Bottom Left Corner",
-      "Bottom Right Corner"
-    ],
-    "embroideryPlacements": [
-      "Center Chest (Bib)",
-      "Bottom Left Corner",
-      "Bottom Right Corner"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-014",
-    "image": "assets/products/Full Apron Striped Black.webp",
-    "images": [
-      "assets/products/Full Apron Striped Black.webp",
-      "assets/products/Full Apron Grey.webp",
-      "assets/products/Full Apron White.webp",
-      "assets/products/Full Apron Black.webp",
-      "assets/products/Full Apron White Side.webp",
-      "assets/products/Full Apron White Back.webp"
-    ],
-    "leadTime": "14-21 Business Days",
-    "long": "A durable apron covering chest to knees, secured with adjustable neck and waist ties for a comfortable fit.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Full Apron Striped Black.webp"
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Black Striped": "assets/products/Full Apron Striped Black.webp",
+      "Grey": "assets/products/Full Apron Grey.webp",
+      "White": "assets/products/Full Apron White.webp",
+      "Black": "assets/products/Full Apron Black.webp"
     },
-    "maxQty": "",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
     "moq": "24",
-    "name": "Full Apron",
+    "maxQty": "",
+    "availability": "",
+    "care": "",
+    "sketch": "assets/products/1791036418301_sketch_TECHNICALS-26.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Center Chest (Bib)",
+      "Bottom Left Corner",
+      "Bottom Right Corner"
+    ],
     "placements": [
       {
         "h": 15,
@@ -1066,28 +1059,30 @@
         "y": 73.5
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Industrial",
-    "short": "Classic full-coverage apron for kitchen and service staff.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
+    "dtfPlacements": [
+      "Center Chest (Bib)",
+      "Bottom Left Corner",
+      "Bottom Right Corner"
     ],
-    "sketch": "assets/products/1791036418301_sketch_TECHNICALS-26.webp",
-    "sketchDescription": "",
-    "sku": "F8-014",
+    "embroideryPlacements": [
+      "Center Chest (Bib)",
+      "Bottom Left Corner",
+      "Bottom Right Corner"
+    ],
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "supportedPlacements": [
-      "Center Chest (Bib)",
-      "Bottom Left Corner",
-      "Bottom Right Corner"
-    ]
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Full Apron Striped Black.webp",
+      "assets/products/Full Apron Grey.webp",
+      "assets/products/Full Apron White.webp",
+      "assets/products/Full Apron Black.webp",
+      "assets/products/Full Apron White Side.webp",
+      "assets/products/Full Apron White Back.webp"
+    ],
+    "image": "assets/products/Full Apron Striped Black.webp"
   },
   {
     "availability": "In Stock",
