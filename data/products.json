@@ -347,49 +347,53 @@
     ]
   },
   {
-    "id": "F8-011",
-    "sku": "F8-011",
-    "name": "Chef Jackets",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "TOP WEAR",
-    "gender": "Men",
-    "sectors": "Food and beverage, Hospitality",
-    "short": "Signature double-breasted jacket for culinary professionals.",
-    "long": "A durable, heat-resistant jacket featuring the classic double-breasted design and breathable reinforced construction.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorHexMap": {
+      "gray": "#3d3d3d"
+    },
+    "colorImageMap": {
+      "Black": "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
+      "White": "assets/products/1790360611444_chef_jacket_white_1-4.webp",
+      "gray": "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
+    },
     "colors": [
       "White",
       "Black",
       "gray"
     ],
-    "colorHexMap": {
-      "gray": "#3d3d3d"
-    },
-    "colorImageMap": {
-      "White": "assets/products/1790360611444_chef_jacket_white_1-4.webp",
-      "Black": "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
-      "gray": "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "8 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361494921_sketch_TECHNICALS-05.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
-      "Upper Left Sleeve"
+      "Center Back",
+      "Upper Sleeve"
     ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Men",
+    "gsm": "180-220 GSM",
+    "id": "F8-011",
+    "image": "assets/products/1790360611444_chef_jacket_white_1-4.webp",
+    "images": [
+      "assets/products/1790360611444_chef_jacket_white_1-4.webp",
+      "assets/products/1790361492168_Chef_Jacket_White_Back_1-2.webp",
+      "assets/products/1790361493146_Chef_Jacket_White_Side_1-1.webp",
+      "assets/products/1790361494119_Chef_Jacket_White_Side_1-2.webp",
+      "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
+      "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A durable, heat-resistant jacket featuring the classic double-breasted design and breathable reinforced construction.",
+    "maxQty": "",
+    "moq": "8 pieces",
+    "name": "Chef Jackets",
     "placements": [
       {
         "h": 18,
@@ -416,80 +420,72 @@
         "y": 48
       }
     ],
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
+    "sectors": "Food and beverage, Hospitality",
+    "short": "Signature double-breasted jacket for culinary professionals.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
+    "sketch": "assets/products/1790361494921_sketch_TECHNICALS-05.webp",
+    "sketchDescription": "",
+    "sku": "F8-011",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/1790360611444_chef_jacket_white_1-4.webp",
-      "assets/products/1790361492168_Chef_Jacket_White_Back_1-2.webp",
-      "assets/products/1790361493146_Chef_Jacket_White_Side_1-1.webp",
-      "assets/products/1790361494119_Chef_Jacket_White_Side_1-2.webp",
-      "assets/products/1791036529233_chef_jacket_black_front_snaps.webp",
-      "assets/products/1791036530079_chef_jacket_grey_front_snaps.webp"
-    ],
-    "image": "assets/products/1790360611444_chef_jacket_white_1-4.webp"
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Upper Left Sleeve"
+    ]
   },
   {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
+    "id": "F8-013",
+    "sku": "F8-013",
+    "name": "Chef Pants",
     "category": "BOTTOM WEAR",
-    "colorImageMap": {
-      "Black": "assets/products/Chef Trousers black.webp",
-      "Black Striped": "assets/products/Chef Trousers Striped Black.webp",
-      "Grey": "assets/products/Chef Trousers Grey.webp"
-    },
+    "gender": "Unisex",
+    "sectors": "Food and beverage, Hospitality, Food & beverage",
+    "short": "Comfortable, durable pants built for the kitchen.",
+    "long": "Loose-fit pants designed for comfort and safety in hot kitchen environments with durable stain-resistant fabric.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "colors": [
       "Black Striped",
       "Black",
       "Grey"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
-    "embroideryPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-013",
-    "image": "assets/products/Chef Trousers Striped Black.webp",
-    "images": [
-      "assets/products/Chef Trousers Striped Black.webp",
-      "assets/products/Chef Trousers black.webp",
-      "assets/products/Chef Trousers Grey.webp"
-    ],
-    "leadTime": "14-21 Business Days",
-    "long": "Loose-fit pants designed for comfort and safety in hot kitchen environments with durable stain-resistant fabric.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Chef Trousers Striped Black.webp"
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Black Striped": "assets/products/Chef Trousers Striped Black.webp",
+      "Black": "assets/products/Chef Trousers black.webp",
+      "Grey": "assets/products/Chef Trousers Grey.webp"
     },
-    "maxQty": "",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
     "moq": "18 pieces",
-    "name": "Chef Pants",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1791134573923_sketch_Chef_Pants.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ],
     "placements": [
       {
         "h": 15,
@@ -524,29 +520,29 @@
         "y": 55
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Food & beverage",
-    "short": "Comfortable, durable pants built for the kitchen.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1791134573923_sketch_Chef_Pants.webp",
-    "sketchDescription": "",
-    "sku": "F8-013",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
+    "dtfPlacements": [
       "Left Hip Pocket",
       "Right Hip Pocket",
       "Left Cargo Pocket / Leg",
       "Right Cargo Pocket / Leg"
-    ]
+    ],
+    "embroideryPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Chef Trousers Striped Black.webp",
+      "assets/products/Chef Trousers black.webp",
+      "assets/products/Chef Trousers Grey.webp"
+    ],
+    "image": "assets/products/Chef Trousers Striped Black.webp"
   },
   {
     "availability": "Made to Order",
