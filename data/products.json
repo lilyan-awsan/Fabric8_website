@@ -2266,22 +2266,19 @@
     ]
   },
   {
-    "id": "F8-018",
-    "sku": "F8-018",
-    "name": "T-shirt",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
     "category": "TOP WEAR",
-    "gender": "Unisex",
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Everyday essential for casual team uniforms.",
-    "long": "A soft, breathable cotton tee ideal for casual work environments, events, or team apparel programs.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
+    "colorImageMap": {
+      "American Blue": "assets/products/T-shirt American Blue.webp",
+      "Army Green": "assets/products/T-shirt Army Green.webp",
+      "Black": "assets/products/T-shirt Black.webp",
+      "Burgundy": "assets/products/T-shirt Burgundy.webp",
+      "Charcoal": "assets/products/T-shirt Charcoal.webp",
+      "Light Blue": "assets/products/T-shirt Light Blue.webp",
+      "Navy": "assets/products/T-shirt Navy.webp",
+      "White": "assets/products/T-shirt White.webp"
+    },
     "colors": [
       "Navy",
       "White",
@@ -2292,32 +2289,41 @@
       "Charcoal",
       "Light Blue"
     ],
-    "colorHexMap": {},
-    "colorImageMap": {
-      "Navy": "assets/products/T-shirt Navy.webp",
-      "Burgundy": "assets/products/T-shirt Burgundy.webp",
-      "White": "assets/products/T-shirt White.webp",
-      "American Blue": "assets/products/T-shirt American Blue.webp",
-      "Army Green": "assets/products/T-shirt Army Green.webp",
-      "Black": "assets/products/T-shirt Black.webp",
-      "Charcoal": "assets/products/T-shirt Charcoal.webp",
-      "Light Blue": "assets/products/T-shirt Light Blue.webp"
-    },
-    "fabric": "Premium Poly-Cotton Blend",
-    "gsm": "180-220 GSM",
-    "leadTime": "14-21 Business Days",
-    "moq": "24 pieces",
-    "maxQty": "",
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
-    "sketch": "assets/products/1790361790301_sketch_TECHNICALS-03.webp",
-    "sketchDescription": "",
-    "supportedPlacements": [
+    "customizationCapability": "both",
+    "dtfPlacements": [
       "Left Chest",
       "Right Chest",
       "Center Back",
       "Upper Sleeve"
     ],
+    "embroideryPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ],
+    "fabric": "Premium Poly-Cotton Blend",
+    "gender": "Unisex",
+    "gsm": "180-220 GSM",
+    "id": "F8-018",
+    "image": "assets/products/T-shirt Navy.webp",
+    "images": [
+      "assets/products/T-shirt Navy.webp",
+      "assets/products/T-shirt Burgundy.webp",
+      "assets/products/T-shirt White.webp",
+      "assets/products/T-shirt American Blue.webp",
+      "assets/products/T-shirt White Side.webp",
+      "assets/products/T-shirt White Back.webp",
+      "assets/products/T-shirt Army Green.webp",
+      "assets/products/T-shirt Black.webp",
+      "assets/products/T-shirt Charcoal.webp",
+      "assets/products/T-shirt Light Blue.webp"
+    ],
+    "leadTime": "14-21 Business Days",
+    "long": "A soft, breathable cotton tee ideal for casual work environments, events, or team apparel programs.",
+    "maxQty": "",
+    "moq": "24 pieces",
+    "name": "T-shirt",
     "placements": [
       {
         "h": 18,
@@ -2352,88 +2358,75 @@
         "y": 48
       }
     ],
-    "dtfPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Everyday essential for casual team uniforms.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
-    "embroideryPlacements": [
-      "Left Chest",
-      "Right Chest",
-      "Center Back",
-      "Upper Sleeve"
-    ],
+    "sketch": "assets/products/1790361790301_sketch_TECHNICALS-03.webp",
+    "sketchDescription": "",
+    "sku": "F8-018",
     "supportedFinishes": [
       "Embroidery",
       "Direct To Fabric (DTF) Printing"
     ],
-    "customizationCapability": "both",
-    "images": [
-      "assets/products/T-shirt Navy.webp",
-      "assets/products/T-shirt Burgundy.webp",
-      "assets/products/T-shirt White.webp",
-      "assets/products/T-shirt American Blue.webp",
-      "assets/products/T-shirt White Side.webp",
-      "assets/products/T-shirt White Back.webp",
-      "assets/products/T-shirt Army Green.webp",
-      "assets/products/T-shirt Black.webp",
-      "assets/products/T-shirt Charcoal.webp",
-      "assets/products/T-shirt Light Blue.webp"
-    ],
-    "image": "assets/products/T-shirt Navy.webp"
+    "supportedPlacements": [
+      "Left Chest",
+      "Right Chest",
+      "Center Back",
+      "Upper Sleeve"
+    ]
   },
   {
-    "availability": "In Stock",
-    "care": "Machine wash cold, do not bleach.",
+    "id": "F8-009",
+    "sku": "F8-009",
+    "name": "Workwear / Waiter Pants",
     "category": "BOTTOM WEAR",
-    "colorImageMap": {
-      "Beige": "assets/products/Trousers Beige.webp",
-      "Black": "assets/products/Trousers Black.webp",
-      "Charcoal": "assets/products/Trousers Charcoal.webp",
-      "Navy": "assets/products/Trousers Navy Front.webp"
-    },
+    "gender": "Men",
+    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
+    "short": "Polished, comfortable pants for service staff.",
+    "long": "A versatile pant designed for all-day wear in hospitality and service settings, with wrinkle-resistant fabric and comfortable movement.",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "colors": [
       "Black",
       "Beige",
       "Navy",
       "Charcoal"
     ],
-    "customizationCapability": "both",
-    "dtfPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
-    "embroideryPlacements": [
-      "Left Hip Pocket",
-      "Right Hip Pocket",
-      "Left Cargo Pocket / Leg",
-      "Right Cargo Pocket / Leg"
-    ],
-    "fabric": "Premium Poly-Cotton Blend",
-    "gender": "Men / Women / Unisex",
-    "gsm": "180-220 GSM",
-    "id": "F8-009",
-    "image": "assets/products/Trousers Black.webp",
-    "images": [
-      "assets/products/Trousers Black.webp",
-      "assets/products/Trousers Beige.webp",
-      "assets/products/Trousers Navy Front.webp",
-      "assets/products/Trousers Black back.webp",
-      "assets/products/Trousers Charcoal.webp"
-    ],
-    "leadTime": "14-21 Business Days",
-    "long": "A versatile pant designed for all-day wear in hospitality and service settings, with wrinkle-resistant fabric and comfortable movement.",
-    "mainImageSelection": {
-      "index": 0,
-      "type": "existing",
-      "url": "assets/products/Trousers Black.webp"
+    "colorHexMap": {},
+    "colorImageMap": {
+      "Black": "assets/products/Trousers Black.webp",
+      "Beige": "assets/products/Trousers Beige.webp",
+      "Navy": "assets/products/Trousers Navy Front.webp",
+      "Charcoal": "assets/products/Trousers Charcoal.webp"
     },
-    "maxQty": "",
+    "fabric": "Premium Poly-Cotton Blend",
+    "gsm": "180-220 GSM",
+    "leadTime": "14-21 Business Days",
     "moq": "8 pieces",
-    "name": "Workwear / Waiter Pants",
+    "maxQty": "",
+    "availability": "In Stock",
+    "care": "Machine wash cold, do not bleach.",
+    "sketch": "assets/products/1790361623238_sketch_TECHNICALS-08.webp",
+    "sketchDescription": "",
+    "supportedPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ],
     "placements": [
       {
         "h": 15,
@@ -2468,29 +2461,31 @@
         "y": 55
       }
     ],
-    "sectors": "Food and beverage, Hospitality, Corporate, Healthcare, Industrial, Education, Aviation",
-    "short": "Polished, comfortable pants for service staff.",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "sketch": "assets/products/1790361623238_sketch_TECHNICALS-08.webp",
-    "sketchDescription": "",
-    "sku": "F8-009",
-    "supportedFinishes": [
-      "Embroidery",
-      "Direct To Fabric (DTF) Printing"
-    ],
-    "supportedPlacements": [
+    "dtfPlacements": [
       "Left Hip Pocket",
       "Right Hip Pocket",
       "Left Cargo Pocket / Leg",
       "Right Cargo Pocket / Leg"
-    ]
+    ],
+    "embroideryPlacements": [
+      "Left Hip Pocket",
+      "Right Hip Pocket",
+      "Left Cargo Pocket / Leg",
+      "Right Cargo Pocket / Leg"
+    ],
+    "supportedFinishes": [
+      "Embroidery",
+      "Direct To Fabric (DTF) Printing"
+    ],
+    "customizationCapability": "both",
+    "images": [
+      "assets/products/Trousers Black.webp",
+      "assets/products/Trousers Beige.webp",
+      "assets/products/Trousers Navy Front.webp",
+      "assets/products/Trousers Black back.webp",
+      "assets/products/Trousers Charcoal.webp"
+    ],
+    "image": "assets/products/Trousers Black.webp"
   },
   {
     "availability": "In Stock",
